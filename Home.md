@@ -2,7 +2,7 @@
 
 ASMC combines (i) homology modeling of family members (MODELLER), (ii) ligand-binding pocket search (P2RANK), (iii) structural alignment of modeled active sites (USalign) and (iv) density-based spatial clustering of obtained alignments (DBSCAN) in a single command line. Clustering step can be carried out on either structural or sequence alignment.
 
-ASMC is entirely written in Python. At the root of the project, the `run_asmc.py' script is used to run the pipeline.
+ASMC is entirely written in Python. At the root of the project, the `run_asmc.py` script is used to run the pipeline.
 
 # Installation
 
