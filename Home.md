@@ -45,7 +45,7 @@ Installation via conda and mamba includes the modeller installation, but you sti
 
  Please follow the links above and the instructions given by their authors.
 
-## Configuration
+# Configuration
 
 In `ASMC/ressources`, add a file exactly named `config_asmc.yml`. This file should contain 3 informations:
 
