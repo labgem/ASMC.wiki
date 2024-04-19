@@ -33,7 +33,7 @@ Clustering options:
   -w , --weighted-pos   pocket position with more weight for clustering, positions are numbered from 1 to the total number of positions. To give several positions, separate them with commas, e.g: 1,6,12
 
 Weblogo options:
-  --prefix              prefix for logo title before the cluster [default: G]
+  --prefix              prefix for logo title before the cluster id [default: G]
   --format              file format for output logos, 'eps' or 'png' [default: 'png']
 ```
 
