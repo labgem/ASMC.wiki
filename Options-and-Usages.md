@@ -10,7 +10,7 @@ options:
   -t , --threads        number of cpu threads [default: 6]
   -l , --log            log file path, if it's not provided the log are display in the stdout
   --end {pocket,modeling,alignment,clustering,logo}
-                        indicates at which stage to stop
+                        indicates at which step to stop
 
 References Structures options:
   -r , --ref            file containing paths to all references
@@ -18,12 +18,12 @@ References Structures options:
   --chain               specifies chains for pocket search, separated by ',' only used if --pocket isn't provided [default: all]
 
 Targets options:
-  If --seqs is given, homology modeling is performed. If --models is given, homology modeling is not performed if --active-site or --msa is given just the clustering is performed
+  If --seqs is given, homology modeling is performed. If --models is given, homology modeling is not performed if --active-sites or --msa is given just the clustering is performed
 
-  -s , --seqs           multi fasta file or directory containing each single fasta file
+  -s , --seqs           multi fasta file
   -m , --models         file containing paths to all models and for each model, his reference
-  -M , --msa            file indicating active site positions for each references, identity_target_ref path and the path of an MSA
-  -a , --active-site    active site alignment in fasta format, can be used to create subgroup
+  -M , --msa            file indicating active site positions for each references, identity_targets_refs path and the path of an MSA
+  -a , --active-site    active sites alignment in fasta format, can be used to create subgroup
   --id                  percent identity cutoff between target and reference to build a model of the target, only used with -s, --seqs [default: 30.0]
 
 Clustering options:
