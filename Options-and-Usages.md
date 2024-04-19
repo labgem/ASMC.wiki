@@ -8,7 +8,7 @@ options:
   -h, --help            show this help message and exit
   -o , --outdir         output directory [default: ./]
   -t , --threads        number of cpu threads [default: 6]
-  -l , --log            log file path, if it's not provided the log are display in the stdout
+  -l , --log            log file path, if it's not provied the log are display in the stdout
   --end {pocket,modeling,alignment,clustering,logo}
                         indicates at which step to stop
 
@@ -18,12 +18,12 @@ References Structures options:
   --chain               specifies chains for pocket search, separated by ',' only used if --pocket isn't provided [default: all]
 
 Targets options:
-  If --seqs is given, homology modeling is performed. If --models is given, homology modeling is not performed if --active-sites or --msa is given just the clustering is performed
+  If --seqs is given, homology modeling is performed. If --models is given, homology modeling is not performed and if --active-sites or --msa is given just the clustering is performed
 
   -s , --seqs           multi fasta file
   -m , --models         file containing paths to all models and for each model, his reference
   -M , --msa            file indicating active site positions for each references, identity_targets_refs path and the path of an MSA
-  -a , --active-site    active sites alignment in fasta format, can be used to create subgroup
+  -a , --active-sites   active sites alignment in fasta format, can be used to create subgroup
   --id                  percent identity cutoff between target and reference to build a model of the target, only used with -s, --seqs [default: 30.0]
 
 Clustering options:
@@ -32,7 +32,7 @@ Clustering options:
   --test {0,1}          0: use the --eps value, 1: test different values
   -w , --weighted-pos   pocket position with more weight for clustering, positions are numbered from 1 to the total number of positions. To give several positions, separate them with commas, e.g: 1,6,12
 
-Weblogo options:
+Sequences logo options:
   --prefix              prefix for logo title before the cluster id [default: G]
   --format              file format for output logos, 'eps' or 'png' [default: 'png']
 ```
