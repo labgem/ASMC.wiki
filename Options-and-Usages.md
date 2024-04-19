@@ -37,7 +37,7 @@ Weblogo options:
   --format              file format for output logos, 'eps' or 'png' [default: 'png']
 ```
 
-# Usage
+# Usages
 
 The options to be used vary according to the data that the user can provide as input
 
