@@ -39,7 +39,7 @@ Sequences logo options:
 
 # Usages
 
-The options to be used vary according to the data that the user can provide as input
+The options to be used vary according to the data that the user can provide as input.
 
 ## Sequences - References structures
 
@@ -62,7 +62,7 @@ outputs:
 
 ## Sequences - References structures - Pockets
 
-It is advisable to define the positions of interest manually, based on the literature or your own expertise.
+It is advisable to manually define the positions of interest, based on the literature or your own expertise.
 
 command:
 ```
@@ -81,7 +81,7 @@ outputs:
 
 ## Models - References structures - Pockets
 
-If the models have already been built using modeller, alphafold or another method
+If the models have already been built using MODELLER, AlphaFold or other method.
 
 command:
 ```
@@ -97,7 +97,7 @@ outputs:
 
 ## Active sites alignment
 
-This option allows you to re-cluster with different parameters or to create sub-groups of a previously obtained group
+This option allows you to re-cluster with different parameters or to create sub-groups of a previously obtained group.
 
 command:
 ```
@@ -108,14 +108,14 @@ outputs:
 - groups_logo.png
 - fasta file for each group
 
-To create sub-groups, simply give one the fasta file returned by a previous run, e.g:
+To create sub-groups of a specific group, simply give the corresponding fasta file returned by a previous run, e.g for the G2 group:
 ```
 python ASMC/run_asmc.py --threads 6 -a G2.fasta
 ```
 
-## Multiple sequences alignment
+## Multiple sequence alignment
 
-ASMC doesn't run multiple sequences alignment. It's necessary to create your own multiple alignment in fasta format. Then, you should build a specific file to give at -M/--msa option. See File Format
+ASMC doesn't run multiple sequence alignment. It's necessary to create your own multiple alignment in fasta format. Then, you should build a specific file to give at -M/--msa option. See File Format.
 
 command:
 ```
