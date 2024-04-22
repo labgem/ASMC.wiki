@@ -12,15 +12,15 @@ Download the latest GitHub release to obtain the code: [https://github.com/labge
 
 ## Python requirements
 
-- Python >=3.8
+- Python ≥ 3.8
 - numpy
 - scikit-learn
 - pyyaml
 - pillow
-- biopython >=1.81
+- biopython ≥ 1.81
 - weblogo
 
-You can install the python dependencies with `pip`, `conda` or `mamba` with theses command and the files given in the releases:
+You can install the python dependencies with `pip`, `conda` or `mamba` with the following commands and the files given in the releases:
 
 **pip**
 ```
@@ -37,7 +37,7 @@ conda env create -n env_name -f env.yml
 mamba env create -n env_name -f env.yml
 ```
 
-Installation via conda and mamba includes the modeller installation, but you still need to request the licence key.
+Installation via conda and mamba includes the MODELLER installation, but you still need to request the license key.
 
 ## External Software dependencies
 
@@ -49,17 +49,17 @@ Installation via conda and mamba includes the modeller installation, but you sti
 
 # Configuration
 
-In `ASMC/ressources`, add a file exactly named `config_asmc.yml`. This file should contain 3 informations:
+In `ASMC/resources`, add a file exactly named `config_asmc.yml`. This file should contain 3 information:
 
-- the path to the `ASMC/ressources/AA_distances.tsv`
+- the path to the `ASMC/resources/AA_distances.tsv`
 - the path or alias of P2RANK executable (or binary name if it's in your PATH)
-- the path or alias of USalign executable (or binary name if it's in your PATH
+- the path or alias of USalign executable (or binary name if it's in your PATH)
 
 Example:
 ```yaml
-distances: "/home/User/ASMC/ressources/AA_distances.tsv"
+distances: "/home/User/ASMC/resources/AA_distances.tsv"
 usalign: "USalign"
 p2rank: "prank"
 ```
 
-The keys should be identical to this example
+The keys should be identical to this example.
