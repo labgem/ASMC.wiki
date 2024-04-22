@@ -134,7 +134,7 @@ options:
   -f , --file   Group tsv file returned by run_asmc.py
   -n , --name   output name without extension
 ```
-command
+command:
 ```
 python /home/tbailly/aladin/ASMC/asmc/groups_tsv_to_csv.py -f groups_x_min_y.tsv 
 ```
