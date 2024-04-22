@@ -8,7 +8,7 @@ ASMC is entirely written in Python. At the root of the project, the `run_asmc.py
 
 ## Download
 
-Download the latest GitHub release to obtained the code: [https://github.com/labgem/ASMC/releases](https://github.com/labgem/ASMC/releases)
+Download the latest GitHub release to obtain the code: [https://github.com/labgem/ASMC/releases](https://github.com/labgem/ASMC/releases)
 
 ## Python requirements
 
