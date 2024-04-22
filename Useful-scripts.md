@@ -61,7 +61,7 @@ The outputs it's show in the stdout.
 
 Note: the positions number correspond to the positions in the active sites sequences in the groups_x_min_y.tsv, so in the sequence NSCGYLRH, the 5th positions is the Y. 
 
-# Compare active site from different methods
+# Compare active sites from different methods
 
 To compare active sites obtained by different methods such alignment of models obtained by modeller, alignment of models obtained by alphafold or multiple sequences alignment. The script `ASMC/asmc/compare_active_site.py` returned the comparison of active sites present in groups_x_min_y.tsv.
 
