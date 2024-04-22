@@ -96,4 +96,47 @@ outputs:
 
 # Visualisation with Pymol
 
+The script `ASMC/asmc/zoom_active_site.py` should be used in the Pymol console. It run some Pymol commands to show the superpose active sites residues. To visualised the active sites:
+
+- Open Pymol and set working directory in a directory containing all the ASMC outputs
+- Use the command `run <path>/ASMC/asmc/zoom_active_site/py` to load the functions
+- Use the command `target ID`, where ID is the ID of a built model, to load the target model and his reference structure
+- Use the `active_site pocket.csv` to zoom on the two active sites
+
+The last command display in the Pymol console the list of corresponding positions, e.g:
+```
+Ref - Target
+189 SER - 94 VAL
+190 THR - 95 SER
+191 GLY - 96 SER
+192 ILE - 97 ILE
+193 CYS - 98 CYS
+197 SER - 102 ALA
+200 LEU - Gap
+202 PHE - 103 ALA
+235 THR - 131 ASP
+268 PRO - 163 PRO
+271 GLN - 166 GLN
+272 TYR - 167 TYR
+275 TYR - Gap
+278 GLU - 170 SER
+```
+
 # Format groups output to CSV
+
+The script `ASMC/asmc/groups_tsv_to_csv` transform a groups_x_min_y.tsv to a csv file. In the new file, each position in the sequence is in its own column. If you open groups_x_min_y.tsv
+
+```
+usage: groups_tsv_to_csv.py [-h] -f  [-n]
+
+options:
+  -h, --help    show this help message and exit
+  -f , --file   Group tsv file returned by run_asmc.py
+  -n , --name   output name without extension
+```
+command
+```
+python /home/tbailly/aladin/ASMC/asmc/groups_tsv_to_csv.py -f groups_x_min_y.tsv 
+```
+output:
+- groups_x_min_y.csv (default name)
