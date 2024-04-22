@@ -12,12 +12,12 @@ Download the latest GitHub release to obtain the code: [https://github.com/labge
 
 ## Python requirements
 
-- Python>=3.8
+- Python >=3.8
 - numpy
 - scikit-learn
 - pyyaml
 - pillow
-- biopython>=1.81
+- biopython >=1.81
 - weblogo
 
 You can install the python dependencies with `pip`, `conda` or `mamba` with theses command and the files given in the releases:
