@@ -93,7 +93,7 @@ If they are multiple references, it's necessary to have the pocket positions of 
 ```
 refA,55,57,59,77,101,102,129,130,131,145,148
 RefZ,A,89,91,93,118,142,143,170,171,172,197,198
-/home/User/data/
+/home/User/data/identity_targets_refs.tsv
 /home/User/data/multiple_sequence_alignment.fasta
 ```
 
@@ -134,10 +134,24 @@ ID5	SCEGVNFIRVDRLVHVGLIGT	1
 
 Note: The group numbering start at `0` and `-1` is the ID for the outlier
 
+## groups_x_min_y.csv
+
+**Output of**:
+- `ASMC/asmc/groups_tsv_to_csv`
+
+```
+ID1,A,C,Q,G,I,N,F,I,R,V,D,Y,E,I,H,I,G,M,G,G,T,-1
+ID2,S,A,E,G,I,N,L,M,R,N,S,F,V,Q,H,V,G,H,Q,G,T,0
+ID3,S,A,E,G,I,N,F,V,R,N,S,F,V,Q,H,V,G,H,Q,G,T,0
+ID4,S,C,E,G,V,N,F,V,R,V,D,R,L,V,H,V,G,L,I,G,T,1
+ID5,S,C,E,G,V,N,F,I,R,V,D,R,L,V,H,V,G,L,I,G,T,1
+```
+
 ## identity_targets_refs.tsv
 
 **Input of**:
 - `ASMC/run_asmc.py` as a path in a file to provided to the `-M/--msa`, see above
+- `ASMC/compare_active_site.py` with the option `-id`
 
 **Output**:
 - `ASMC/run_asmc.py` if the `-s/--seqs` is provided (homology modelling performed by ASMC with MODELLER)
@@ -154,3 +168,21 @@ id5	refZ	62.50
 ```
 
 Note: the identity_targets_refs.tsv returns by `ASMC/run_asmc.py` have 4th columns, the last columns contains the value of `--id` options
+
+## active_site_checking.tsv
+
+**Outpu of**:
+- `ASMC/asmc/compare_active_site.py`
+
+The format of this file is: `ID	G1	SEQ1	G2	SEQ2	DIFF	REF_ID	PERC_ID	REF_SEQ`, e.g:
+
+```
+ID	G1	SEQ1	G2	SEQ2	DIFF	REF_ID	PERC_ID	REF_SEQ
+ID22	0	FGSNLGCYEVFMYP	0	FGSNLGCYEVFMYP	0	REFC	16.81	LPSQLDWYEVMEYP
+ID45	0	ILSKVAWFEVFVPG	-1	ILS-VAWFEAVIYP	5	REFB	18.14	VLSAAAWYEIIVYP
+ID48	0	VGSEVTWYESAMYP	0	VGSSVTWYESAMYP	1	REFD	26.85	LGSQVTWYEIIIYP
+ID61	0	IASQMGWYEAIIYP	0	IASQMGWYEAIIYP	0	REFB	39.82	VLSAAAWYEIIVYP
+ID67	0	ILSAAAWYEIIVYP	0	ILSAAAWYEIIVYP	0	REFB	51.77	VLSAAAWYEIIVYP
+```
+
+Note: The values in G1 and G2 columns are just the id of the groups for their respective runs. Two `0` doesn't signify that the members composition is identical for the two groups and. However multiple runs with same parameters on the same active sites alignment returns always the same clusters. 
