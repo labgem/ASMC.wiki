@@ -98,7 +98,7 @@ outputs:
 
 The script `ASMC/asmc/zoom_active_site.py` should be used in the Pymol console. It runs some Pymol commands to show the superposed active site residues. To visualise the active sites:
 
-- Open Pymol and set a directory containing all the ASMC outputs as working directory
+- Open Pymol and set a directory containing **all the ASMC outputs** as working directory
 - Use the command `run <path>/ASMC/asmc/zoom_active_site/py` to load the functions
 - Use the command `target ID`, where ID is the ID of a built model, to load the target model and his reference structure
 - Use the `active_site pocket.csv` to zoom on the two active sites
