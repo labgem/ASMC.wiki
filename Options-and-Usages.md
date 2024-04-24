@@ -8,11 +8,11 @@ options:
   -h, --help            show this help message and exit
   -o , --outdir         output directory [default: ./]
   -t , --threads        number of cpu threads [default: 6]
-  -l , --log            log file path, if it's not provied the log are display in the stdout
+  -l , --log            log file path, if it's not provided the logs are display in the stdout
   --end {pocket,modeling,alignment,clustering,logo}
-                        indicates at which step to stop
+                        indicates at which step to stop [default: logo]
 
-References Structures options:
+Reference Structures options:
   -r , --ref            file containing paths to all references
   -p , --pocket         file indicating for each reference, the chain and the active site positions. If no file is provided, P2RANK is run to detect pockets
   --chain               specifies chains for pocket search, separated by ',' only used if --pocket isn't provided [default: all]
@@ -22,17 +22,17 @@ Targets options:
 
   -s , --seqs           multi fasta file
   -m , --models         file containing paths to all models and for each model, his reference
-  -M , --msa            file indicating active site positions for each references, identity_targets_refs path and the path of an MSA
+  -M , --msa            file indicating active site positions for each reference, identity_targets_refs path and the path of a MSA
   -a , --active-sites   active sites alignment in fasta format, can be used to create subgroup
   --id                  percent identity cutoff between target and reference to build a model of the target, only used with -s, --seqs [default: 30.0]
 
 Clustering options:
   -e , --eps            maximum distance between two samples for them to be considered neighbours [0,1] [default: auto]
   --min-samples         the number of samples in a neighbourhood for a point to be considered as a core point [default: auto]
-  --test {0,1}          0: use the --eps value, 1: test different values
+  --test {0,1}          0: use the --eps value, 1: test different [default: 0]values
   -w , --weighted-pos   pocket position with more weight for clustering, positions are numbered from 1 to the total number of positions. To give several positions, separate them with commas, e.g: 1,6,12
 
-Sequences logo options:
+Sequence logo options:
   --prefix              prefix for logo title before the cluster id [default: G]
   --format              file format for output logos, 'eps' or 'png' [default: 'png']
 ```
