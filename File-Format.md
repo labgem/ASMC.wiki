@@ -12,7 +12,7 @@ For sequence ID in fasta file, you could put any ID but, all `|`, `:` and `.` wi
 - `ASMC/run_asmc.py` with the option `-r/--ref`
 - `AMSC/asmc/compute_perc_id.py` with the option `-r/--ref-str`
 
-Mandatory to runs ASMC based on structures.
+Mandatory to run ASMC based on structures.
 
 This file contains one reference structure path per line, e.g:
 
@@ -29,13 +29,13 @@ This file contains one reference structure path per line, e.g:
 **Output of**:
 - `ASMC/run_asmc.py` if the option `-p/--pocket` isn't provided
 
-File used to indicates the active sites positions. The format is `ID,Chain,pos...`, e.g:
+File used to indicate the active sites positions. The format is `ID,Chain,pos...`, e.g:
 
 ```
 RefA,A,55,57,59,77,101,102,129,130,131,145,148
 RefZ,A,89,91,93,118,142,143,170,171,172,197,198
 ```
-if it's not provided, it's build by ASMC.
+If not provided, this file will be built by ASMC.
 
 ## Models file
 
@@ -43,12 +43,12 @@ if it's not provided, it's build by ASMC.
 - `ASMC/run_asmc.py` with the option `-m/--models`
 - `AMSC/asmc/compute_perc_id.py` with the option `-r/--ref-str`*
 
-*_only the firts column is necessary._
+*_only the first column is necessary._
 
 **Output of**:
 - `ASMC/run_asmc.py` if the option `-s/--seqs` is provided
 
-File build by ASMC if the modelling steps is performed. Otherwise the file should be build by yourself and provided to `ASMC/run_asmc.py`, e.g:
+File built by ASMC if the modelling steps is performed. Otherwise, the file should be built by yourself and provided to `ASMC/run_asmc.py`, e.g:
 
 ```
 /home/User/data/models/target_1.pdb /home/User/data/RefA.pdb
@@ -61,10 +61,10 @@ File build by ASMC if the modelling steps is performed. Otherwise the file shoul
 - `ASMC/run_asmc.py` with the option `-a/--active-sites`
 
 **Output of**:
-- `ASMC/run_asmc.py` if the option `-a/--active-sites` isn't provide
+- `ASMC/run_asmc.py` if the option `-a/--active-sites` isn't provided
 - `ASMC/run_asmc.py` also returns a fasta file for each group which can be used with the option `-a/--active-sites`
 
-This is simply a fasta file containing all active site sequence that you want to clustered, e.g:
+This is simply a fasta file containing all active site sequences that you want to clustered, e.g:
 ```
 >A0A015SZL4
 MGAPECWKFSRHHEYERD
@@ -79,7 +79,7 @@ MGAPECWEKANLREYKGA
 **Input of**:
 - `ASMC/run_asmc.py` with the option `-M/--msa`
 
-The file should contains 2 information if only one reference is used:
+The file should contain 2 information if only one reference is used:
 - The active site positions in the reference sequence
 - The path to the multiple sequence alignment
 
@@ -88,7 +88,7 @@ refA,55,57,59,77,101,102,129,130,131,145,148
 /home/User/data/multiple_sequence_alignment.fasta
 ``` 
 
-If they are multiple references, it's necessary to have the pocket positions of each references and to provided the path to a file like identity_targets_refs.tsv (see below)
+If they are multiple references, it's necessary to have 1) the pocket positions of each reference and 2) the path to a file similar to identity_targets_refs.tsv (see below)
 
 ```
 refA,55,57,59,77,101,102,129,130,131,145,148
@@ -102,7 +102,7 @@ RefZ,A,89,91,93,118,142,143,170,171,172,197,198
 **Input of**:
 - `AMSC/asmc/compute_perc_id.py` with the option `-R/--ref-seq`
 
-This file is an input of `ASMC/asmc/compute_perc_id.py` with the options `--ref-seq` and contains one reference ID per line, e.g:
+This file is an input of `ASMC/asmc/compute_perc_id.py` with the option `--ref-seq` and contains one reference ID per line, e.g:
 
 ```
 RefA
@@ -118,9 +118,9 @@ RefZ
 **Output of**:
 - `ASMC/run_asmc.py`
 
-The `x` correspond to the `-e/--eps` value of the `ASMC/run_asmc.py`. By default the value is `auto` so the value is automatically choose before the clustering based on the normalised distances distribution.
+The `x` corresponds to the `-e/--eps` value of the `ASMC/run_asmc.py`. By default, the value is `auto` so the value is automatically chosen before the clustering, based on the normalised distances distribution.
 
-The `y` correspond to the `--min-samples` value. By default the value is `auto` so the value is `5` if the number of samples ≤ 1500 and 25 for more.
+The `y` corresponds to the `--min-samples` value of the `ASMC/run_asmc.py`. By default, the value is `auto` so the value is `5` if the number of samples ≤ 1500 and `25` for more.
 
 The format is `ID Active_site_sequence Group_id`, e.g:
 
@@ -132,7 +132,7 @@ ID4	SCEGVNFVRVDRLVHVGLIGT	1
 ID5	SCEGVNFIRVDRLVHVGLIGT	1
 ```
 
-Note: The group numbering start at `0` and `-1` is the ID for the outlier
+Note: The group numbering starts at `0` and `-1` is the ID for the outliers
 
 ## groups_x_min_y.csv
 
@@ -150,7 +150,7 @@ ID5,S,C,E,G,V,N,F,I,R,V,D,R,L,V,H,V,G,L,I,G,T,1
 ## identity_targets_refs.tsv
 
 **Input of**:
-- `ASMC/run_asmc.py` as a path in a file to provided to the `-M/--msa`, see above
+- `ASMC/run_asmc.py` as a path in a file to provide to the `-M/--msa`, see above
 - `ASMC/compare_active_site.py` with the option `-id`
 
 **Output**:
@@ -167,7 +167,7 @@ id4	refZ	50.00
 id5	refZ	62.50
 ```
 
-Note: the identity_targets_refs.tsv returns by `ASMC/run_asmc.py` have 4th columns, the last columns contains the value of `--id` options
+Note: the identity_targets_refs.tsv returned by `ASMC/run_asmc.py` have 4 columns, the last column contains the value of `--id` option
 
 ## active_site_checking.tsv
 
@@ -185,4 +185,4 @@ ID61	0	IASQMGWYEAIIYP	0	IASQMGWYEAIIYP	0	REFB	39.82	VLSAAAWYEIIVYP
 ID67	0	ILSAAAWYEIIVYP	0	ILSAAAWYEIIVYP	0	REFB	51.77	VLSAAAWYEIIVYP
 ```
 
-Note: The values in G1 and G2 columns are just the id of the groups for their respective runs. Two `0` doesn't signify that the members composition is identical for the two groups and. However multiple runs with same parameters on the same active sites alignment returns always the same clusters. 
+Note: The values in G1 and G2 columns are just the id of the groups for their respective runs. Two `0` doesn't signify that the members composition is identical for the two groups. However, multiple runs with same parameters on the same active sites alignment always return the same clusters. 
