@@ -39,17 +39,34 @@ Sequence logo options:
 
 # Usages
 
-The options to be used vary according to the data that the user can provide as input.
+ASMC aims at highlighting the amino acid diversity that composes the active site of a given homologous protein family. To achieve this, ASMC requires at least one reference protein structure – as we shall see later, more relevant groups are obtained by increasing the number of reference protein structures. Reference structures should be carefully selected under the biological context (open/close state, monomer, ligands, enzymatic results...) and priority should be given to high-resolution holo structures, namely protein-ligand complexes, since active sites are often better characterized.
 
-## Sequences - References structures
+The ASMC pipeline is designed as a user-friendly automated framework to achieve the modeling and clustering of homologous protein active sites. Otherwise, ASMC can be executed in several ways, depending on the user’s objective:
+- ASMC with user-refined pocket(s) - Recommended
+- Pocket Search
+- Homology Modeling
+- Structural Alignment
+- MSA Clustering
+- Re-Clustering
 
-command:
+## Output Summary
+|  | ASMC with user-refined pocket(s) | ASMC default | Pocket Search | Homology Modeling | Structural Alignment | MSA Clustering | Re-Clustering |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+
+## ASMC with user-refined pocket(s) - Recommended
+
+It is advisable to manually define the positions of interest, based on the literature and/or your own expertise.
+
 ```
-python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta
+python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences.fasta
 ```
 outputs:
-- pocket.csv
-- prank_outputs
 - models/
 - models.txt
 - identity_targets_ref.tsv
@@ -60,15 +77,14 @@ outputs:
 - groups_logo.png
 - fasta file for each group
 
-## Sequences - References structures - Pockets
+## Pocket Search
 
-It is advisable to manually define the positions of interest, based on the literature or your own expertise.
-
-command:
 ```
-python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences.fasta
+python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta
 ```
 outputs:
+- pocket.csv
+- prank_outputs
 - models/
 - models.txt
 - identity_targets_ref.tsv
