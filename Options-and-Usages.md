@@ -73,64 +73,28 @@ It is advisable to manually define the positions of interest, based on the liter
 ```
 python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences.fasta
 ```
-outputs:
-- models/
-- models.txt
-- identity_targets_ref.tsv
-- pairwise/
-- superposition/
-- active_site_alignment.fasta
-- groups_x_min_y.tsv
-- groups_logo.png
-- fasta file for each group
 
 ## Pocket Search
 
 ```
 python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta
 ```
-outputs:
-- pocket.csv
-- prank_outputs
-- models/
-- models.txt
-- identity_targets_ref.tsv
-- pairwise/
-- superposition/
-- active_site_alignment.fasta
-- groups_x_min_y.tsv
-- groups_logo.png
-- fasta file for each group
 
 ## Models - References structures - Pockets
 
 If the models have already been built using MODELLER, AlphaFold or other method.
 
-command:
 ```
 python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -m models.txt
 ```
-outputs:
-- pairwise/
-- superposition/
-- active_site_alignment.fasta
-- groups_x_min_y.tsv
-- groups_logo.png
-- fasta file for each group
 
 ## Active sites alignment
 
 This option allows you to re-cluster with different parameters or to create sub-groups of a previously obtained group.
 
-command:
 ```
 python ASMC/run_asmc.py --threads 6 -a active_sites_alignment.fasta
 ```
-outputs:
-- groups_x_min_y.tsv
-- groups_logo.png
-- fasta file for each group
-
 To create sub-groups of a specific group, simply give the corresponding fasta file returned by a previous run, e.g for the G2 group:
 ```
 python ASMC/run_asmc.py --threads 6 -a G2.fasta
@@ -140,12 +104,6 @@ python ASMC/run_asmc.py --threads 6 -a G2.fasta
 
 ASMC doesn't run multiple sequence alignment. It's necessary to create your own multiple alignment in fasta format. Then, you should build a specific file to give at -M/--msa option. See File Format.
 
-command:
 ```
 python ASMC/run_asmc.py --threads 6 --msa msa.txt
 ```
-outputs:
-- active_sites_alignment.fasta
-- groups_x_min_y.tsv
-- groups_logo.png
-- fasta file for each group
