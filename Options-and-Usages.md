@@ -52,17 +52,17 @@ The ASMC pipeline is designed as a user-friendly automated framework to achieve 
 ## Output Summary
 |  | ASMC default | ASMC with user-refined pocket(s) | Pocket Search | Homology Modeling | Structural Alignment | MSA Clustering | Re-Clustering |
 |:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| pocket.csv |  |  |  |  |  |  |  |
-| prank_outputs |  |  |  |  |  |  |  |
-| models/ |  |  |  |  |  |  |  |
-| models.txt |  |  |  |  |  |  |  |
-| identity_targets_ref.tsv |  |  |  |  |  |  |  |
-| pairwise/ |  |  |  |  |  |  |  |
-| superposition/ |  |  |  |  |  |  |  |
-| active_site_alignment.fasta |  |  |  |  |  |  |  |
-| groups_x_min_y.tsv |  |  |  |  |  |  |  |
-| groups_logo.png |  |  |  |  |  |  |  |
-| fasta file for each group |  |  |  |  |  |  |  |
+| pocket.csv | :heavy_check_mark:  |  |  |  |  |  |  |
+| prank_outputs | :heavy_check_mark: |  |  |  |  |  |  |
+| models/ | :heavy_check_mark: | :heavy_check_mark: |  |  |  |  |  |
+| models.txt | :heavy_check_mark: | :heavy_check_mark: |  |  |  |  |  |
+| identity_targets_ref.tsv | :heavy_check_mark: | :heavy_check_mark: |  |  |  |  |  |
+| pairwise/ | :heavy_check_mark: | :heavy_check_mark: |  |  |  |  |  |
+| superposition/ | :heavy_check_mark: | :heavy_check_mark: |  |  |  |  |  |
+| active_site_alignment.fasta | :heavy_check_mark: | :heavy_check_mark: |  |  |  |  |  |
+| groups_x_min_y.tsv | :heavy_check_mark: | :heavy_check_mark: |  |  |  |  |  |
+| groups_logo.png | :heavy_check_mark: | :heavy_check_mark: |  |  |  |  |  |
+| fasta file for each group | :heavy_check_mark: | :heavy_check_mark: |  |  |  |  |  |
 
 ## ASMC with user-refined pocket(s) - Recommended
 
