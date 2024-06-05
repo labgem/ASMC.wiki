@@ -110,12 +110,13 @@ python ASMC/run_asmc.py --threads 6 --msa msa.txt
 
 ## Re-Clustering
 
-This option allows you to re-cluster with different parameters or to create sub-groups of a previously obtained group.
+To re-cluster with different parameters.
 
 ```
-python ASMC/run_asmc.py --threads 6 -a active_sites_alignment.fasta
+python ASMC/run_asmc.py --threads 6 -a active_sites_alignment.fasta --eps 0.1 --min-samples 15
 ```
-To create sub-groups of a specific group, simply give the corresponding fasta file returned by a previous run, e.g for the G2 group:
+
+To create sub-groups of an existing group, simply give the corresponding fasta file returned by a previous run, e.g for the G2 group:
 
 ```
 python ASMC/run_asmc.py --threads 6 -a G2.fasta
