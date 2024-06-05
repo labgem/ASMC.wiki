@@ -88,13 +88,13 @@ python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta --end p
 
 ## Homology Modeling
 
-If the models have already been built using MODELLER, AlphaFold or other method.
-
 ```
 python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences.fasta --end modeling 
 ```
 
 ## Structural Alignment
+
+If the models have already been built using MODELLER, AlphaFold or other method.
 
 ```
 python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -m models.txt --end alignment
