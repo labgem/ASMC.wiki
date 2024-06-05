@@ -42,6 +42,7 @@ Sequence logo options:
 ASMC aims at highlighting the amino acid diversity that composes the active site of a given homologous protein family. To achieve this, ASMC requires at least one reference protein structure – as we shall see later, more relevant groups are obtained by increasing the number of reference protein structures. Reference structures should be carefully selected under the biological context (open/close state, monomer, ligands, enzymatic results...) and priority should be given to high-resolution holo structures, namely protein-ligand complexes, since active sites are often better characterized.
 
 The ASMC pipeline is designed as a user-friendly automated framework to achieve the modeling and clustering of homologous protein active sites. Otherwise, ASMC can be executed in several ways, depending on the user’s objective:
+- ASMC default
 - ASMC with user-refined pocket(s) - Recommended
 - Pocket Search
 - Homology Modeling
@@ -66,6 +67,11 @@ The ASMC pipeline is designed as a user-friendly automated framework to achieve 
 
 (*): this output will be created depending on whether the user provides specific inputs. See sections below for more details.
 
+## ASMC default
+```
+python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences.fasta
+```
+
 ## ASMC with user-refined pocket(s) - Recommended
 
 It is advisable to manually define the positions of interest, based on the literature and/or your own expertise.
@@ -80,7 +86,7 @@ python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences
 python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta
 ```
 
-## Models - References structures - Pockets
+## Homology Modeling
 
 If the models have already been built using MODELLER, AlphaFold or other method.
 
@@ -88,7 +94,23 @@ If the models have already been built using MODELLER, AlphaFold or other method.
 python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -m models.txt
 ```
 
-## Active sites alignment
+## Structural Alignment
+
+ASMC doesn't run multiple sequence alignment. It's necessary to create your own multiple alignment in fasta format. Then, you should build a specific file to give at -M/--msa option. See File Format.
+
+```
+python ASMC/run_asmc.py --threads 6 --msa msa.txt
+```
+
+## MSA Clustering
+
+ASMC doesn't run multiple sequence alignment. It's necessary to create your own multiple alignment in fasta format. Then, you should build a specific file to give at -M/--msa option. See File Format.
+
+```
+python ASMC/run_asmc.py --threads 6 --msa msa.txt
+```
+
+## Re-Clustering
 
 This option allows you to re-cluster with different parameters or to create sub-groups of a previously obtained group.
 
@@ -98,12 +120,4 @@ python ASMC/run_asmc.py --threads 6 -a active_sites_alignment.fasta
 To create sub-groups of a specific group, simply give the corresponding fasta file returned by a previous run, e.g for the G2 group:
 ```
 python ASMC/run_asmc.py --threads 6 -a G2.fasta
-```
-
-## Multiple sequence alignment
-
-ASMC doesn't run multiple sequence alignment. It's necessary to create your own multiple alignment in fasta format. Then, you should build a specific file to give at -M/--msa option. See File Format.
-
-```
-python ASMC/run_asmc.py --threads 6 --msa msa.txt
 ```
