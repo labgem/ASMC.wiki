@@ -64,6 +64,8 @@ The ASMC pipeline is designed as a user-friendly automated framework to achieve 
 | groups_logo.png | :heavy_check_mark: | :heavy_check_mark: |  |  |  | :heavy_check_mark: | :heavy_check_mark: |
 | fasta file for each group | :heavy_check_mark: | :heavy_check_mark: |  |  |  | :heavy_check_mark: | :heavy_check_mark: |
 
+(*): this output will be created depending on whether the user provides specific inputs. See sections below for more details.
+
 ## ASMC with user-refined pocket(s) - Recommended
 
 It is advisable to manually define the positions of interest, based on the literature and/or your own expertise.
