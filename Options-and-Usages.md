@@ -59,7 +59,7 @@ The ASMC pipeline is designed as a user-friendly automated framework to achieve 
 | identity_targets_ref.tsv | :heavy_check_mark: | :heavy_check_mark: |  | :heavy_check_mark: | **\*** |  |  |
 | pairwise/ | :heavy_check_mark: | :heavy_check_mark: |  |  | :heavy_check_mark: |  |  |
 | superposition/ | :heavy_check_mark: | :heavy_check_mark: |  |  | :heavy_check_mark: |  |  |
-| active_site_alignment.fa | :heavy_check_mark: | :heavy_check_mark: |  |  | :heavy_check_mark: |  |  |
+| active_site_alignment.fasta | :heavy_check_mark: | :heavy_check_mark: |  |  | :heavy_check_mark: |  |  |
 | groups_x_min_y.tsv | :heavy_check_mark: | :heavy_check_mark: |  |  |  | :heavy_check_mark: | :heavy_check_mark: |
 | groups_logo.png | :heavy_check_mark: | :heavy_check_mark: |  |  |  | :heavy_check_mark: | :heavy_check_mark: |
 | fasta file for each group | :heavy_check_mark: | :heavy_check_mark: |  |  |  | :heavy_check_mark: | :heavy_check_mark: |
