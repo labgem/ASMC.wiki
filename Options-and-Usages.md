@@ -50,14 +50,19 @@ The ASMC pipeline is designed as a user-friendly automated framework to achieve 
 - Re-Clustering
 
 ## Output Summary
-|  | ASMC with user-refined pocket(s) | ASMC default | Pocket Search | Homology Modeling | Structural Alignment | MSA Clustering | Re-Clustering |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
+|  | ASMC default | ASMC with user-refined pocket(s) | Pocket Search | Homology Modeling | Structural Alignment | MSA Clustering | Re-Clustering |
+|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| pocket.csv |  |  |  |  |  |  |  |
+| prank_outputs |  |  |  |  |  |  |  |
+| models/ |  |  |  |  |  |  |  |
+| models.txt |  |  |  |  |  |  |  |
+| identity_targets_ref.tsv |  |  |  |  |  |  |  |
+| pairwise/ |  |  |  |  |  |  |  |
+| superposition/ |  |  |  |  |  |  |  |
+| active_site_alignment.fasta |  |  |  |  |  |  |  |
+| groups_x_min_y.tsv |  |  |  |  |  |  |  |
+| groups_logo.png |  |  |  |  |  |  |  |
+| fasta file for each group |  |  |  |  |  |  |  |
 
 ## ASMC with user-refined pocket(s) - Recommended
 
