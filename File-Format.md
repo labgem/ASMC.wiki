@@ -171,7 +171,7 @@ Note: the identity_targets_refs.tsv returned by `ASMC/run_asmc.py` have 4 column
 
 ## active_site_checking.tsv
 
-**Outpu of**:
+**Output of**:
 - `ASMC/asmc/compare_active_site.py`
 
 The format of this file is: `ID	G1	SEQ1	G2	SEQ2	DIFF	REF_ID	PERC_ID	REF_SEQ`, e.g:
@@ -185,4 +185,4 @@ ID61	0	IASQMGWYEAIIYP	0	IASQMGWYEAIIYP	0	REFB	39.82	VLSAAAWYEIIVYP
 ID67	0	ILSAAAWYEIIVYP	0	ILSAAAWYEIIVYP	0	REFB	51.77	VLSAAAWYEIIVYP
 ```
 
-Note: The values in G1 and G2 columns are just the id of the groups for their respective runs. Two `0` doesn't signify that the members composition is identical for the two groups. However, multiple runs with same parameters on the same active sites alignment always return the same clusters. 
+Note: The values in G1 and G2 columns are just the id of the groups for their respective runs. Two `0` don't signify that the members composition is identical for the two groups. However, multiple runs with same parameters on the same active sites alignment always return the same clusters. 
