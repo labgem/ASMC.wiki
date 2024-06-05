@@ -69,7 +69,7 @@ The ASMC pipeline is designed as a user-friendly automated framework to achieve 
 
 ## ASMC default
 ```
-python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences.fasta
+python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta
 ```
 
 ## ASMC with user-refined pocket(s) - Recommended
@@ -83,7 +83,7 @@ python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences
 ## Pocket Search
 
 ```
-python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta
+python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta --end pocket
 ```
 
 ## Homology Modeling
@@ -91,20 +91,18 @@ python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta
 If the models have already been built using MODELLER, AlphaFold or other method.
 
 ```
-python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -m models.txt
+python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences.fasta --end modeling 
 ```
 
 ## Structural Alignment
 
-ASMC doesn't run multiple sequence alignment. It's necessary to create your own multiple alignment in fasta format. Then, you should build a specific file to give at -M/--msa option. See File Format.
-
 ```
-python ASMC/run_asmc.py --threads 6 --msa msa.txt
+python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -m models.txt --end alignment
 ```
 
 ## MSA Clustering
 
-ASMC doesn't run multiple sequence alignment. It's necessary to create your own multiple alignment in fasta format. Then, you should build a specific file to give at -M/--msa option. See File Format.
+ASMC doesn't run multiple sequence alignment. It's necessary to create your own multiple alignment in fasta format. Then, you should build a specific file to give to -M/--msa option. See File Format.
 
 ```
 python ASMC/run_asmc.py --threads 6 --msa msa.txt
@@ -118,6 +116,7 @@ This option allows you to re-cluster with different parameters or to create sub-
 python ASMC/run_asmc.py --threads 6 -a active_sites_alignment.fasta
 ```
 To create sub-groups of a specific group, simply give the corresponding fasta file returned by a previous run, e.g for the G2 group:
+
 ```
 python ASMC/run_asmc.py --threads 6 -a G2.fasta
 ```
