@@ -58,8 +58,8 @@ In `ASMC/resources`, add a file exactly named `config_asmc.yml`. This file shoul
 Example:
 ```yaml
 distances: "/home/User/ASMC/resources/AA_distances.tsv"
-usalign: "/home/User/bin/USalign"
-p2rank: "/home/User/bin/prank"
+usalign: "/home/User/bin/USALIGN/USalign"
+p2rank: "/home/User/bin/p2rank_2.4.1/prank"
 ```
 
 The keys should be identical to this example.
