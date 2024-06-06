@@ -43,7 +43,7 @@ ASMC aims at highlighting the amino acid diversity that composes the active site
 
 The ASMC pipeline is designed as a user-friendly automated framework to achieve the modeling and clustering of homologous protein active sites. Otherwise, ASMC can be executed in several ways, depending on the user’s objective:
 - ASMC default
-- ASMC with user-refined pocket(s) - Recommended
+- ASMC with user-refined pocket(s) - RECOMMENDED
 - Pocket Search
 - Homology Modeling
 - Structural Alignment
