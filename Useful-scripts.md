@@ -95,7 +95,7 @@ The script `ASMC/asmc/zoom_active_site.py` should be used in the Pymol console. 
 - Open Pymol and set a directory containing **all the ASMC outputs** as working directory
 - Use the command `run <path>/ASMC/asmc/zoom_active_site/py` to load the functions
 - Use the command `target ID`, where ID is the ID of a built model, to load the target model and his reference structure
-- Use the `active_site pocket.csv` to zoom on the two active sites
+- Use the `active_site_pocket.csv` to zoom on the two active sites
 
 The last command displays the list of corresponding positions in the Pymol console, e.g:
 ```
@@ -118,7 +118,7 @@ Ref - Target
 
 # Format groups output to CSV
 
-The script `ASMC/asmc/groups_tsv_to_csv` transforms a groups_x_min_y.tsv to a csv file. In the new file, each position in the sequence is in its own column.
+The script `ASMC/asmc/groups_tsv_to_csv` transforms a [TSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) into a [CSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ycsv). In the new file, each position in the sequence is in its own column.
 
 ```
 usage: groups_tsv_to_csv.py [-h] -f  [-n]
