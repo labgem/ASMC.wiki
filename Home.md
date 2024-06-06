@@ -52,14 +52,14 @@ Installation via conda and mamba includes the MODELLER installation, but you sti
 In `ASMC/resources`, add a file exactly named `config_asmc.yml`. This file should contain 3 information:
 
 - the path to the `ASMC/resources/AA_distances.tsv`
-- the path or alias of P2RANK executable (or binary name if it's in your PATH)
-- the path or alias of USalign executable (or binary name if it's in your PATH)
+- the path of P2RANK executable
+- the path of USalign executable
 
 Example:
 ```yaml
 distances: "/home/User/ASMC/resources/AA_distances.tsv"
-usalign: "USalign"
-p2rank: "prank"
+usalign: "/home/User/bin/USalign"
+p2rank: "/home/User/bin/prank"
 ```
 
 The keys should be identical to this example.
