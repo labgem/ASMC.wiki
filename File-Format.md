@@ -10,7 +10,7 @@ For sequence ID in fasta file, you could put any ID but, all `|`, `:` and `.` wi
 
 **Input of**:
 - `ASMC/run_asmc.py` with the option `-r/--ref`
-- `AMSC/asmc/compute_perc_id.py` with the option `-r/--ref-str`
+- `ASMC/asmc/compute_perc_id.py` with the option `-r/--ref-str`
 
 Mandatory to run ASMC based on structures.
 
@@ -41,7 +41,7 @@ If not provided, this file will be built by ASMC.
 
 **Input of**:
 - `ASMC/run_asmc.py` with the option `-m/--models`
-- `AMSC/asmc/compute_perc_id.py` with the option `-r/--ref-str`*
+- `ASMC/asmc/compute_perc_id.py` with the option `-r/--ref-str`*
 
 *_only the first column is necessary._
 
@@ -100,7 +100,7 @@ RefZ,A,89,91,93,118,142,143,170,171,172,197,198
 ## Reference sequence file
 
 **Input of**:
-- `AMSC/asmc/compute_perc_id.py` with the option `-R/--ref-seq`
+- `ASMC/asmc/compute_perc_id.py` with the option `-R/--ref-seq`
 
 This file is an input of `ASMC/asmc/compute_perc_id.py` with the option `--ref-seq` and contains one reference ID per line, e.g:
 
@@ -112,7 +112,7 @@ RefZ
 ## groups_x_min_y.tsv
 
 **Input of**:
-- `AMSC/asmc/compare_active_site.py` with the option `-f1` and `-f2`
+- `ASMC/asmc/compare_active_site.py` with the option `-f1` and `-f2`
 - `ASMC/asmc/groups_tsv_to_csv` with the option `-f/--file`
 
 **Output of**:
@@ -155,7 +155,7 @@ ID5,S,C,E,G,V,N,F,I,R,V,D,R,L,V,H,V,G,L,I,G,T,1
 
 **Output**:
 - `ASMC/run_asmc.py` if the `-s/--seqs` is provided (homology modelling performed by ASMC with MODELLER)
-- `AMSC/asmc/compute_perc_id.py`
+- `ASMC/asmc/compute_perc_id.py`
 
 example for `AMSC/asmc/compute_perc_id.py`:
 
