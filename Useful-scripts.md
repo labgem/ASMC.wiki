@@ -128,9 +128,8 @@ options:
   -f , --file   Group tsv file returned by run_asmc.py
   -n , --name   output name without extension
 ```
-command:
+User must provide a [TSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv).
+
 ```
 python /home/tbailly/aladin/ASMC/asmc/groups_tsv_to_csv.py -f groups_x_min_y.tsv 
 ```
-output:
-- groups_x_min_y.csv (default name)
