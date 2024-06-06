@@ -25,14 +25,10 @@ python ASMC/asmc/compute_perc_id.py -s sequences.fasta --ref-seq ref_seq.txt
 ```
 ## Set of structure targets
 
-User must provide a set of homologous protein structures and a [reference structure file]() called by the `--ref-seq` option.
+User must provide a set of homologous protein structures and a [reference structure file](https://github.com/labgem/ASMC/wiki/File-Format#reference-structure-file) called by the `--ref-str` option.
 ```
 python ASMC/asmc/compute_perc_id.py -r models.txt --ref-str ref_str.txt
-``` 
-output:
-- identity_targets_refs.tsv
-
-*ref_str.txt* should contain the path of one structure reference per line. See File Format for an example.
+```
 
 # Extract amino acid at a specific position
 
