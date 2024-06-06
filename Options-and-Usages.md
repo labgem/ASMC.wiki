@@ -47,8 +47,9 @@ The ASMC pipeline is designed as a user-friendly automated framework to achieve 
 - Pocket Search
 - Homology Modeling
 - Structural Alignment
-- MSA Clustering
-- Re-Clustering
+- Clustering
+  - MSA Clustering
+  - Re-Clustering
 
 ## Output Summary
 |  | ASMC default | ASMC with user-refined pocket(s) | Pocket Search | Homology Modeling | Structural Alignment | MSA Clustering | Re-Clustering |
@@ -114,7 +115,8 @@ User must provide a [reference file](https://github.com/labgem/ASMC/wiki/File-Fo
 python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -m models.txt --end alignment
 ```
 
-## MSA Clustering
+### Clustering
+#### *MSA Clustering*
 
 ASMC doesn't run multiple sequence alignment. It's necessary to create your own multiple alignment in fasta format. Then, you should build a specific file to give to -M/--msa option. See File Format.
 
@@ -122,7 +124,7 @@ ASMC doesn't run multiple sequence alignment. It's necessary to create your own 
 python ASMC/run_asmc.py --threads 6 --msa msa.txt
 ```
 
-## Re-Clustering
+#### *Re-Clustering*
 
 To re-cluster with different parameters.
 
