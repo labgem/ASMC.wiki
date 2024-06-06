@@ -118,7 +118,7 @@ python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -m models.tx
 ### Clustering
 Run the **Clustering** step starting from either a Multiple Sequence Alignment (MSA) or an ASMC output group.
 #### *MSA Clustering*
-First, user must [calculate the percentage identity](https://github.com/labgem/ASMC/wiki/Useful-scripts#get-percentage-identity-between-targets-and-references) between targets and reference(s). This step is optional if there is only one reference and mandatory if there are several.
+First, user must [calculate the identity percentage](https://github.com/labgem/ASMC/wiki/Useful-scripts#get-identity-percentage-between-targets-and-references) between targets and reference(s). This step is optional if there is only one reference and mandatory if there are several.
 
 User must provide a MSA in fasta format (not performed by ASMC) and a [specific file](https://github.com/labgem/ASMC/wiki/File-Format#input-for---msa-options) called using the `--msa` option.
 
