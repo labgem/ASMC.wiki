@@ -76,7 +76,7 @@ User must provide a [reference file](https://github.com/labgem/ASMC/wiki/File-Fo
 python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta
 ```
 
-## ASMC with user-refined pocket(s) - Recommended
+## ASMC with user-refined pocket(s) - RECOMMENDED
 Skip **Pocket Search** and run **Homology Modeling**, **Structural Alignment** and **Clustering**.
 It is advisable to manually define the active site positions, based on the literature and/or your own expertise.
 
