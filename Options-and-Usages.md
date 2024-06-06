@@ -85,20 +85,28 @@ User must provide a [reference file](https://github.com/labgem/ASMC/wiki/File-Fo
 python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences.fasta
 ```
 
-## Pocket Search
+## ASMC with specific objective
+
+### Pocket Search
+Stop ASMC after the **Pocket Search** - option `--end pocket`.
+
+User must provide a [reference file](https://github.com/labgem/ASMC/wiki/File-Format#reference-structure-file) relating to protein reference(s) and a set of homologous protein fasta sequences.
 
 ```
 python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta --end pocket
 ```
 
-## Homology Modeling
+### Homology Modeling
+Stop ASMC after the **Homology Modeling** - option `--end modeling`.
+
+User must provide a [reference file](https://github.com/labgem/ASMC/wiki/File-Format#reference-structure-file) relating to protein reference(s), a [pocket csv file](https://github.com/labgem/ASMC/wiki/File-Format#pocket-csv-file) and a set of homologous protein fasta sequences.
 
 ```
 python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences.fasta --end modeling 
 ```
 
-## Structural Alignment
-
+### Structural Alignment
+Stop ASMC after the **Structural Alignment** - option `--end alignment`.
 If the models have already been built using MODELLER, AlphaFold or other method.
 
 ```
