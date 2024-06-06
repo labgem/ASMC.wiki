@@ -44,7 +44,7 @@ options:
   -a , --aa-type    amino acid type to search, must be either 1-letter amino acid, 'aromatic', 'acidic', 'basic', 'polar' or 'hydrophobic'
   -g , --group      group id, if not used, search in all groups
 ```
-The position numbering corresponds to the position in the active site sequences within `groups_x_min_y.tsv`; e.g, If the user is looking for a tyrosine (Y) at position 5, the command line is as follows: 
+The position numbering corresponds to the position in the active site sequences within `groups_x_min_y.tsv`; e.g, if the user is looking for a tyrosine (Y) at position 5, the command line is as follows: 
 
 ```
 python ASMC/asmc/extract_aa.py -f groups_x_min_y.tsv -p 5 -a Y
