@@ -118,7 +118,7 @@ Ref - Target
 
 # Format groups output to CSV
 
-The script `ASMC/asmc/groups_tsv_to_csv` transforms a [TSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) into a [CSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ycsv). In the new file, each position in the sequence is in its own column.
+The script `ASMC/asmc/groups_tsv_to_csv` transforms a TSV file into a CSV file. In the new file, each position in the sequence is in its own column.
 
 ```
 usage: groups_tsv_to_csv.py [-h] -f  [-n]
@@ -133,3 +133,4 @@ User must provide a [TSV file](https://github.com/labgem/ASMC/wiki/File-Format#g
 ```
 python /home/tbailly/aladin/ASMC/asmc/groups_tsv_to_csv.py -f groups_x_min_y.tsv 
 ```
+Output file is a [CSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ycsv).
