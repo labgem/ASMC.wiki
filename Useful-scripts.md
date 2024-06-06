@@ -133,4 +133,4 @@ User must provide a [TSV file](https://github.com/labgem/ASMC/wiki/File-Format#g
 ```
 python /home/tbailly/aladin/ASMC/asmc/groups_tsv_to_csv.py -f groups_x_min_y.tsv 
 ```
-Output file is a [CSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ycsv).
+The output file is a [CSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ycsv).
