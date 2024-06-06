@@ -30,9 +30,9 @@ User must provide a set of homologous protein structures and a [reference struct
 python ASMC/asmc/compute_perc_id.py -r models.txt --ref-str ref_str.txt
 ```
 
-# Extract amino acid at a specific position
+# Extract amino acid at a queried position
 
-The script `ASMC/asmc/extract_aa.py` extracts the lines of groups_x_min_y.tsv that contain a specific amino acid or residue type at a specific position.
+The script `ASMC/asmc/extract_aa.py` extracts the lines of [groups_x_min_y.tsv](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) that contain a specific amino acid or residue type at a queried position.
 
 ```
 usage: extract_aa.py [-h] -f  -p  -a  [-g]
@@ -44,15 +44,13 @@ options:
   -a , --aa-type    amino acid type to search, must be either 1-letter amino acid, 'aromatic', 'acidic', 'basic', 'polar' or 'hydrophobic'
   -g , --group      group id, if not used, search in all groups
 ```
+The position numbering corresponds to the position in the active site sequences within `groups_x_min_y.tsv`; e.g, If the user is looking for a tyrosine (Y) at position 5, the command line is as follows: 
 
-command
 ```
 python ASMC/asmc/extract_aa.py -f groups_x_min_y.tsv -p 5 -a Y
 ```
-
 Outputs are displayed in the stdout.
-
-Note: the position numbering corresponds to the position in the active sites sequences in the groups_x_min_y.tsv, e.g, in the sequence NSCGYLRH, the 5th position is the Y. 
+ 
 
 # Compare active sites from different methods
 
