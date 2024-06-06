@@ -64,7 +64,7 @@ File built by ASMC if the modelling steps is performed. Otherwise, the file shou
 - `ASMC/run_asmc.py` if the option `-a/--active-sites` isn't provided
 - `ASMC/run_asmc.py` also returns a fasta file for each group which can be used with the option `-a/--active-sites`
 
-This is simply a fasta file containing all active site sequences that you want to clustered, e.g:
+This is simply a fasta file containing all active site sequences to be clustered, e.g:
 ```
 >A0A015SZL4
 MGAPECWKFSRHHEYERD
