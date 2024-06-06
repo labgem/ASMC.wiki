@@ -1,4 +1,4 @@
-# Get percentage identity between targets and reference(s)
+# Get identity percentage between targets and reference(s)
 
 When modelling is carried out by MODELLER (ASMC default), the percentage of identity between the target sequences and the reference structure(s) is calculated. This information is used to determine the reference(s) that will be used to model and align the target. Active sites are extracted on the basis of the alignment between the targets and their respective reference. 
 
@@ -15,7 +15,7 @@ options:
   -R , --ref-seq   file containing the reference sequences id
 ```
 
-Sequence + It's also possible to use the script to choose a reference structure for a set of AlphaFold structures or other pre-build models.
+PercentageSequence + It's also possible to use the script to choose a reference structure for a set of AlphaFold structures or other pre-build models.
 
 ## Set of sequence targets
 User must provide a set of homologous protein sequences and a [reference sequence file](https://github.com/labgem/ASMC/wiki/File-Format#reference-sequence-file) called by the `--ref-seq` option.
