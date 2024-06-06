@@ -70,7 +70,7 @@ The ASMC pipeline is designed as a user-friendly automated framework to achieve 
 ## ASMC default
 Run the whole ASMC workflow including **Pocket Search**, **Homology Modeling**, **Structural Alignment** and **Clustering**.
 
-User must provide a [file](https://github.com/labgem/ASMC/wiki/File-Format#reference-structure-file) relating to protein reference(s) and a set of homologous protein sequences.
+User must provide a [reference file](https://github.com/labgem/ASMC/wiki/File-Format#reference-structure-file) relating to protein reference(s) and a set of homologous protein fasta sequences.
 ```
 python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta
 ```
@@ -78,6 +78,8 @@ python ASMC/run_asmc.py --threads 6 -r reference_file -s sequences.fasta
 ## ASMC with user-refined pocket(s) - Recommended
 Skip **Pocket Search** and run **Homology Modeling**, **Structural Alignment** and **Clustering**.
 It is advisable to manually define the active site positions, based on the literature and/or your own expertise.
+
+User must provide a [reference file](https://github.com/labgem/ASMC/wiki/File-Format#reference-structure-file) relating to protein reference(s), a [pocket csv file](https://github.com/labgem/ASMC/wiki/File-Format#pocket-csv-file) and a set of homologous protein fasta sequences.
 
 ```
 python ASMC/run_asmc.py --threads 6 -r reference_file -p pocket.csv -s sequences.fasta
