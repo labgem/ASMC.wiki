@@ -1,8 +1,8 @@
-# Get percentage identity between targets and references
+# Get percentage identity between targets and reference(s)
 
-When modelling is carried out by MODELLER (ASMC default), the percentage of identity between the target sequences and the reference structures is calculated. This information is used to determine the references that will be used to model and align the target. Active sites are extracted on the basis of the alignment between the targets and their reference. 
+When modelling is carried out by MODELLER (ASMC default), the percentage of identity between the target sequences and the reference structure(s) is calculated. This information is used to determine the reference(s) that will be used to model and align the target. Active sites are extracted on the basis of the alignment between the targets and their respective reference. 
 
-To extract and cluster the active sites from a MSA with multiple reference sequences, it's necessary to pass a specific file to `run_asmc.py`. 
+To extract and cluster the active sites from a MSA with multiple reference sequences, it's necessary to first pass the file `identity_targets_refs.tsv` to `run_asmc.py`.
 
 The script `ASMC/asmc/compute_perc_id.py` is used to create this file.
 
@@ -16,15 +16,11 @@ options:
   -r , --ref-str   file containing the reference structure paths
   -R , --ref-seq   file containing the reference sequences id
 ```
+User must provide a set of homologous protein sequences and a [reference sequence file](https://github.com/labgem/ASMC/wiki/File-Format#reference-sequence-file) called by the `--ref-seq` option.
 
-command:
 ```
 python ASMC/asmc/compute_perc_id.py -s sequences.fasta --ref-seq ref_seq.txt
 ```
-output:
-- identity_targets_refs.tsv
-
-*ref_seq.txt* should contain one reference id per line. See File Format for an example.
 
 It's also possible to use the script to choose a reference structure for a set of AlphaFold structures or other pre-build models.
 
