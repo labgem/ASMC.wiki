@@ -30,6 +30,7 @@ User must provide a set of homologous protein structures and a [reference struct
 python ASMC/asmc/compute_perc_id.py -r models.txt --ref-str ref_str.txt
 ```
 
+
 # Extract amino acid at a queried position
 
 The script `ASMC/asmc/extract_aa.py` extracts the lines of [groups_x_min_y.tsv](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) that contain a specific amino acid or residue type at a queried position.
@@ -50,7 +51,7 @@ The position numbering corresponds to the position in the active site sequences 
 python ASMC/asmc/extract_aa.py -f groups_x_min_y.tsv -p 5 -a Y
 ```
 Outputs are displayed in the stdout.
- 
+
 
 # Compare active sites from different methods
 
@@ -73,6 +74,7 @@ python ASMC/asmc/compare_active_site.py -f1 groups_x_min_y.tsv -f2 groups_a_min_
 ```
 
 The output file is named [active_site_checking.tsv](https://github.com/labgem/ASMC/wiki/File-Format#active_site_checkingtsv).
+
 
 # Retrieve unique active sites and obtain some statistics
 
