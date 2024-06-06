@@ -54,17 +54,17 @@ The ASMC pipeline is designed as a user-friendly automated framework to achieve 
 ## Output Summary
 |  | ASMC default | ASMC with user-refined pocket(s) | Pocket Search | Homology Modeling | Structural Alignment | MSA Clustering | Re-Clustering |
 |:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| pocket.csv | :heavy_check_mark: |  | :heavy_check_mark: | **\*** | **\*** |  |  |
-| prank_outputs | :heavy_check_mark: |  | :heavy_check_mark: | **\*** | **\*** |  |  |
-| models/ | :heavy_check_mark: | :heavy_check_mark: |  | :heavy_check_mark: | **\*** |  |  |
-| models.txt | :heavy_check_mark: | :heavy_check_mark: |  | :heavy_check_mark: | **\*** |  |  |
-| identity_targets_ref.tsv | :heavy_check_mark: | :heavy_check_mark: |  | :heavy_check_mark: | **\*** |  |  |
-| pairwise/ | :heavy_check_mark: | :heavy_check_mark: |  |  | :heavy_check_mark: |  |  |
-| superposition/ | :heavy_check_mark: | :heavy_check_mark: |  |  | :heavy_check_mark: |  |  |
-| active_site_alignment.fasta | :heavy_check_mark: | :heavy_check_mark: |  |  | :heavy_check_mark: |  |  |
-| groups_x_min_y.tsv | :heavy_check_mark: | :heavy_check_mark: |  |  |  | :heavy_check_mark: | :heavy_check_mark: |
-| groups_logo.png | :heavy_check_mark: | :heavy_check_mark: |  |  |  | :heavy_check_mark: | :heavy_check_mark: |
-| fasta file for each group | :heavy_check_mark: | :heavy_check_mark: |  |  |  | :heavy_check_mark: | :heavy_check_mark: |
+| pocket.csv | :white_check_mark: |  | :white_check_mark: | **\*** | **\*** |  |  |
+| prank_outputs | :white_check_mark: |  | :white_check_mark: | **\*** | **\*** |  |  |
+| models/ | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | **\*** |  |  |
+| models.txt | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | **\*** |  |  |
+| identity_targets_ref.tsv | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | **\*** |  |  |
+| pairwise/ | :white_check_mark: | :white_check_mark: |  |  | :white_check_mark: |  |  |
+| superposition/ | :white_check_mark: | :white_check_mark: |  |  | :white_check_mark: |  |  |
+| active_site_alignment.fasta | :white_check_mark: | :white_check_mark: |  |  | :white_check_mark: |  |  |
+| groups_x_min_y.tsv | :white_check_mark: | :white_check_mark: |  |  |  | :white_check_mark: | :white_check_mark: |
+| groups_logo.png | :white_check_mark: | :white_check_mark: |  |  |  | :white_check_mark: | :white_check_mark: |
+| fasta file for each group | :white_check_mark: | :white_check_mark: |  |  |  | :white_check_mark: | :white_check_mark: |
 
 (*): this output will be created depending on whether the user provides specific inputs. See sections below for more details.
 
