@@ -54,7 +54,7 @@ Outputs are displayed in the stdout.
 
 # Compare active sites from different methods
 
-The script `ASMC/asmc/compare_active_site.py` returns the comparison of active sites present in groups_x_min_y.tsv.
+The script `ASMC/asmc/compare_active_site.py` returns the comparison of active sites present within [groups_x_min_y.tsv](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv).
 
 ```
 usage: compare_active_site.py [-h] -f1  -f2  -id
@@ -66,12 +66,13 @@ options:
   -id         identity_targets_refs.tsv
 ```
 
-command
+User must provide a [TSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) for each clustering method (MSA, structure, pairwise) and the [identity_targets_refs.tsv](https://github.com/labgem/ASMC/wiki/File-Format#identity_targets_refstsv) called by the `-id` option.
+
 ```
 python ASMC/asmc/compare_active_site.py -f1 groups_x_min_y.tsv -f2 groups_a_min_b.tsv -id identity_targets_refs.tsv
 ```
-output:
-- active_site_checking.tsv
+
+The output file is named [active_site_checking.tsv](https://github.com/labgem/ASMC/wiki/File-Format#active_site_checkingtsv).
 
 # Retrieve unique active sites and obtain some statistics
 
