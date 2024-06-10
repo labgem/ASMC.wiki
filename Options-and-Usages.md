@@ -1,6 +1,6 @@
 # Command line options
 
-`usage: run_asmc.py [-h] [-o] [-t] [-l] [--end {pocket,modeling,alignment,clustering,logo}] [-r] [-p] [--chain] (-s  | -m  | -M  | -a ) [--id] [-e] [--min-samples] [--test {0,1}] [-w] [--prefix] [--format]`
+`usage: run_asmc.py [-h] [-o] [-t] [-l] [--end {pocket,modeling,alignment,clustering,logo}] [-r] [-p] [--chain] (-s  | -m  | -M  | -a ) [--id] [-e] [--min-samples] [--test {0,1}] [-w] [--prefix] [--format] [--resolution]`
 
 Help message:
 ```
@@ -35,6 +35,7 @@ Clustering options:
 Sequence logo options:
   --prefix              prefix for logo title before the cluster id [default: G]
   --format              file format for output logos, 'eps' or 'png' [default: 'png']
+  --resolution          image resolution (png only), 150, 300 or 600 dpi [default: 300]
 ```
 
 # Usages
