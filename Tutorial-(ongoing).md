@@ -8,5 +8,7 @@ This step is critical since ASMC relies on the homology modeling step to obtain 
 Regarding the AmDH family, ASMC groups were found to be more relevant when increasing the number of reference protein structures: AmDH4, MsmeAmDH and CfusAmDH being representative of G1-G2, G3 and G4 groups, respectively.
 
 ## Active site pocket
+ASMC analyses amino acid diversity of protein active sites either given by the user or directly predicted through the ASMC workflow. We advise users to **carefully define their queried active site by selecting its amino acid composition based on their own experience (enzymatic assays, mutation, docking...) or literature**.
 
+Regarding the AmDH family, automated prediction of the active site was not satisfying, as the NAD(P)-binding domain is fused with the substrate-binding pocket and should not be part of the analysis. Consequently, the active site was defined manually with 21 residues belonging to the first sphere around the ligand and which proved to be important and/or crucial for the enzymatic reaction.  
 
