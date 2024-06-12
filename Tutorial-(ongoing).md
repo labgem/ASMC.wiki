@@ -32,3 +32,12 @@ Once the [`pocket.csv`](https://github.com/labgem/ASMC/wiki/File-Format#pocket-c
 ```
 python ASMC/run_asmc.py --log run_asmc.log --threads 6 -r reference_file -p pocket.csv -s sequences.fasta
 ```
+
+## Analyze ASMC outputs
+Scripts were designed to further analyze ASMC clusters:
+- [`stats.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#retrieve-unique-active-sites-and-obtain-some-statistics)
+- [`zoom_active_site.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#visualisation-with-pymol)
+- [`groups_tsv_to_csv.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#format-groups-output-to-csv)
+- [`extract_aa.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#extract-amino-acid-at-a-queried-position)
+
+## Compare ASMC methods
