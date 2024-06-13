@@ -117,7 +117,16 @@ python ASMC/run_asmc.py --log run_asmc.log --threads 6 -r reference_file -p pock
 ```
 
 ### Clustering
-Run the **Clustering** step starting from either a Multiple Sequence Alignment (MSA) or an ASMC output group.
+Run the **Clustering** step starting from either a list of models, a Multiple Sequence Alignment (MSA) or an ASMC output group.
+#### *List of Models*
+User want to run ASMC clustering starting from existing 3D models and structural references with known pocket.
+
+User must provide the [pocket](https://github.com/labgem/ASMC/wiki/File-Format#pocket-csv-file) and the [model](https://github.com/labgem/ASMC/wiki/File-Format#models-file) files with the options `-p` and `-m`, respectively.
+
+```
+python ASMC/run_asmc.py --log run_asmc.log --threads 6 -r reference_file -p pocket.csv -m models.txt
+```
+
 #### *MSA Clustering*
 First, user must [calculate the identity percentage](https://github.com/labgem/ASMC/wiki/Useful-scripts#get-identity-percentage-between-targets-and-references) between targets and reference(s). This step is optional if there is only one reference and mandatory if there are several.
 
