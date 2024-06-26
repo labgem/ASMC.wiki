@@ -17,13 +17,13 @@ options:
 
 The identity percentage can be calculated using either target sequences, if the user has run the ASMC using a set of sequences, or target 3D structures, if the user has run the ASMC using pre-built 3D models (MODELLER, AlphaFold...).
 
-## Set of sequence targets
+## From a set of sequence targets
 User must provide a set of homologous protein sequences and a [reference sequence file](https://github.com/labgem/ASMC/wiki/File-Format#reference-sequence-file) called by the `--ref-seq` option.
 
 ```
 python ASMC/asmc/compute_perc_id.py -s sequences.fasta --ref-seq ref_seq.txt
 ```
-## Set of structure targets
+## From a set of structure targets
 
 User must provide a set of homologous protein structures and a [reference structure file](https://github.com/labgem/ASMC/wiki/File-Format#reference-structure-file) called by the `--ref-str` option.
 ```
