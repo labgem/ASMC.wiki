@@ -1,5 +1,8 @@
+# Requirement
+[Installation](https://github.com/labgem/ASMC?tab=readme-ov-file#installation) and [Configuration](https://github.com/labgem/ASMC?tab=readme-ov-file#configuration) steps must be completed before this part.
+
 # Preface
-This tutorial details how to run ASMC on a family of homologous proteins, named Amine Dehydrogenases (AmDHs), when the active site residues are known (cf. [ASMC with user-refined pocket](https://github.com/labgem/ASMC/wiki/Options-and-Usages#asmc-with-user-refined-pockets---recommended)).
+This tutorial describes how to run ASMC on a family of homologous proteins, named Amine Dehydrogenases (AmDHs), when the active site residues are known (cf. [ASMC with user-refined pocket](https://github.com/labgem/ASMC/wiki/Options-and-Usages#asmc-with-user-refined-pockets---recommended)).
 
 A directory is available at ASMC/to_complete, containing the following input files:
 - `ADH4.pdb` : PDB ID 6G1M, chain B. 
@@ -9,7 +12,7 @@ A directory is available at ASMC/to_complete, containing the following input fil
 - `pocket.csv` : list of amino acid residues considered as part of the active site.
 - `sequences.fasta` : a set of 954 protein sequences in FASTA format (950 AmDHs + 4 reference AmDHs).
 
-The last file required is `reference_file` that must be written as follows, by replacing `<path_to_ASMC>` with the right path:
+The last file required is `reference_file` which must be written as follows, replacing `<path_to_ASMC>` with the path to where the ASMC repository was downloaded:
 ```
 <path_to_ASMC>/ASMC/docs/tutorial/ADH4.pdb
 <path_to_ASMC>/ASMC/docs/tutorial/DH35.pdb
@@ -19,9 +22,8 @@ The last file required is `reference_file` that must be written as follows, by r
 
 NB: if the active site is unknown, please consider this [section](https://github.com/labgem/ASMC/wiki/Options-and-Usages#asmc-default).
 
-# Command line
-### Known active site
-Once the [`pocket.csv`](https://github.com/labgem/ASMC/wiki/File-Format#pocket-csv-file) file is available, run ASMC with the `-p` option (cf. [ASMC with user-refined pocket](https://github.com/labgem/ASMC/wiki/Options-and-Usages#asmc-with-user-refined-pockets---recommended)).
+# Usage
+Run ASMC with `reference_file`, `pocket.csv` and `sequences.fasta` called with the `-r`, `-p` and `-s` options, respectively.
 ```
 python ASMC/run_asmc.py --log run_asmc.log --threads 6 -r reference_file -p pocket.csv -s sequences.fasta
 ```
