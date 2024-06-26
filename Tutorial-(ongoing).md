@@ -1,3 +1,25 @@
+# Preface
+This tutorial details how to run ASMC on a family of homologous proteins, named Amine Dehydrogenases (AmDHs), when the active site residues are known (cf. [ASMC with user-refined pocket](https://github.com/labgem/ASMC/wiki/Options-and-Usages#asmc-with-user-refined-pockets---recommended)).
+
+A directory is available at ASMC/to_complete, containing the following input files:
+- `ADH4.pdb` : PDB ID 6G1M, chain B. 
+- `DH35.pdb` : PDB ID 6IAU, chain B.
+- `DHP6.pdb` : PDB ID 6IAQ, chain A.
+- `MATA.pdb` : PDB ID 7ZBO, chain A.
+- `pocket.csv` : list of amino acid residues considered as part of the active site.
+- `sequences.fasta` : a set of 954 protein sequences in FASTA format (950 AmDHs + 4 reference AmDHs).
+
+The last file required is `reference_file` that must be written as follows, by replacing `<path_to_ASMC>` with the right path:
+```
+<path_to_ASMC>/ASMC/docs/tutorial/ADH4.pdb
+<path_to_ASMC>/ASMC/docs/tutorial/DH35.pdb
+<path_to_ASMC>/ASMC/docs/tutorial/DHP6.pdb
+<path_to_ASMC>/ASMC/docs/tutorial/MATA.pdb
+```
+
+NB: if the active site is unknown, please consider this [section](https://github.com/labgem/ASMC/wiki/Options-and-Usages#asmc-default).
+
+# Command line
 ### Known active site
 Once the [`pocket.csv`](https://github.com/labgem/ASMC/wiki/File-Format#pocket-csv-file) file is available, run ASMC with the `-p` option (cf. [ASMC with user-refined pocket](https://github.com/labgem/ASMC/wiki/Options-and-Usages#asmc-with-user-refined-pockets---recommended)).
 ```
