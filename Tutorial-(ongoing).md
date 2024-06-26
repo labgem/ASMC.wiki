@@ -42,7 +42,7 @@ Once completed, the following output file are available:
 - `pairwise/`: 
 - `superposition/` : 
 
-## Analyze ASMC outputs
+# Analyze ASMC outputs
 Scripts were designed to further analyze ASMC clusters:
 - [`stats.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#retrieve-unique-active-sites-and-obtain-some-statistics)
 - [`zoom_active_site.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#visualisation-with-pymol)
