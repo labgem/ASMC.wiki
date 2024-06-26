@@ -42,4 +42,4 @@ Once completed, the following output file are available:
 - `pairwise/` : 
 - `superposition/` : 
 
-Scripts were designed to further analyze ASMC clusters, more details in the section [How to deal with ASMC outputs](https://github.com/labgem/ASMC/wiki/Options-and-Usages#how-to-deal-with-asmc-outputs).
+Several python scripts were designed to further analyze ASMC clusters, more details in the section [How to deal with ASMC outputs](https://github.com/labgem/ASMC/wiki/Options-and-Usages#how-to-deal-with-asmc-outputs).
