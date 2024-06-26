@@ -164,7 +164,7 @@ User must provide the [active site alignment file](https://github.com/labgem/ASM
 python ASMC/run_asmc.py -o group_split --log run_asmc.log --threads 6 -a G2.fasta
 ```
 
-## How to deal with ASMC outputs?
+## How to deal with ASMC outputs
 When the ASMC process is complete, you should get two important output files: `groups_logo.png`, displaying the sequence logos for each ASMC group in a column, and [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) from which you can obtain some interesting information.
 - search for specific amino acids at a certain active site position ([`extract_aa.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#extract-amino-acid-at-a-queried-position)).
 - remove duplicated active site sequences ([`stats.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#retrieve-unique-active-sites-and-obtain-some-statistics)).
