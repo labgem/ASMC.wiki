@@ -84,14 +84,14 @@ The file should contain 2 information if only one reference is used:
 - The path to the multiple sequence alignment
 
 ```
-refA,55,57,59,77,101,102,129,130,131,145,148
+refA,A,55,57,59,77,101,102,129,130,131,145,148
 /home/User/data/multiple_sequence_alignment.fasta
 ``` 
 
 If they are multiple references, it's necessary to have 1) the pocket positions of each reference and 2) the path to a file similar to identity_targets_refs.tsv (see below)
 
 ```
-refA,55,57,59,77,101,102,129,130,131,145,148
+refA,A,55,57,59,77,101,102,129,130,131,145,148
 RefZ,A,89,91,93,118,142,143,170,171,172,197,198
 /home/User/data/identity_targets_refs.tsv
 /home/User/data/multiple_sequence_alignment.fasta
