@@ -170,4 +170,4 @@ When the ASMC process is complete, you should get two important output files: `g
 - remove duplicated active site sequences ([`stats.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#retrieve-unique-active-sites-and-obtain-some-statistics)).
 - compare with another file `groups_x_min_y.tsv`, e.g, between structure- and MSA-based clustering ([`compare_active_site.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#compare-active-sites-from-different-methods)).
 - format as CSV to facilitate manual investigation in a spreadsheet program ([`groups_tsv_to_csv`](https://github.com/labgem/ASMC/wiki/Useful-scripts#format-groups-output-to-csv)).
-- visualize a specific target superimposed on its reference structure by following the steps described [here](https://github.com/labgem/ASMC/wiki/Useful-scripts#visualisation-with-pymol).
+- visualize with Pymol a specific target superimposed on its reference structure, by following the steps described [here](https://github.com/labgem/ASMC/wiki/Useful-scripts#visualisation-with-pymol).
