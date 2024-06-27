@@ -44,6 +44,6 @@ Once completed, the following output file are available:
 
 Proteins belonging to group -1 (`G-1.fasta`) must be considered as "outliers" since DBSCAN was unable to group them in a cluster >= 5 members. This do not mean these proteins are not interesting and users are advised to consider them.
 
-If a group is wide enough, users can try to generate sub-clusters using the [Re-clustering](https://github.com/labgem/ASMC/wiki/Options-and-Usages#re-clustering) procedure, by playing with the `--eps` parameter. 
+If a group is wide enough, users can try to generate sub-clusters using the [Re-Clustering](https://github.com/labgem/ASMC/wiki/Options-and-Usages#re-clustering) procedure, by playing with the `--eps` parameter. 
 
 Several python scripts were designed to further analyze ASMC clusters, more details in the section [How to deal with ASMC outputs](https://github.com/labgem/ASMC/wiki/Options-and-Usages#how-to-deal-with-asmc-outputs).
