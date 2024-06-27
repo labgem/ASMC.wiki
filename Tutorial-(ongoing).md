@@ -37,7 +37,7 @@ Once completed, the following output file are available:
 - [`active_site_alignment.fasta`](https://github.com/labgem/ASMC/wiki/File-Format#active-sites-alignment) : active site sequences for each protein, in FASTA format.
 - [`groups_0.12_min_5.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) : clustering computed by DBSCAN, here with `eps=0.12` and `min_samples=5`.
 - `GX.fasta` : FASTA file for each DBSCAN group, here with `X = [-1:3]`.
-- `groups_logo.png` : 
+- `groups_logo.png` : sequence logos for all DBSCAN groups (Figure 1), with the number of sequences per group indicated in the bottom right-hand corner.
 - `models/` : directory including all the 3D models listed in `models.txt`.
 - `pairwise/` : directory including all the structural pairwise alignments, computed by US-align, in FASTA format. 
 - `superposition/` : directory including all the PDB models with 3D coordinates aligned on its reference.
