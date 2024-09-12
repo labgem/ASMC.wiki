@@ -169,16 +169,16 @@ asmc run -o group_split --log run_asmc.log --threads 6 -a G2.fasta
 ## How to deal with ASMC outputs
 When the ASMC process is complete, you should get two important output files: `groups_logo.png`, displaying the sequence logos for each ASMC group in a column, and [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) from which you can obtain some interesting information with the following subcommands.
 ### asmc extract 
-Extracts lines (i.e. active site sequences) that contain a specific amino acid or residue type at a queried position (cf. [`extract_aa.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#extract-amino-acid-at-a-queried-position)).
+Extracts lines (i.e. active site sequences) that contain a specific amino acid or residue type at a queried position (cf. subcommand [`extract`](https://github.com/labgem/ASMC/wiki/Useful-scripts#extract-amino-acid-at-a-queried-position)).
 
 ### asmc unique
-Remove duplicated active site sequences (cf. [`stats.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#retrieve-unique-active-sites-and-obtain-some-statistics)).
+Remove duplicated active site sequences (cf. subcommand [`unique`](https://github.com/labgem/ASMC/wiki/Useful-scripts#retrieve-unique-active-sites-and-obtain-some-statistics)).
 
 ### asmc compare
-Compare with another file `groups_x_min_y.tsv`, e.g, between structure- and MSA-based clustering (cf. [`compare_active_site.py`](https://github.com/labgem/ASMC/wiki/Useful-scripts#compare-active-sites-from-different-methods)).
+Compare with another file `groups_x_min_y.tsv`, e.g, between structure- and MSA-based clustering (cf. subcommand [`compare`](https://github.com/labgem/ASMC/wiki/Useful-scripts#compare-active-sites-from-different-methods)).
 
 ### asmc to_xlsx
-Format as XLSX to facilitate manual investigation in a spreadsheet program (cf. [`groups_tsv_to_csv`](https://github.com/labgem/ASMC/wiki/Useful-scripts#format-groups-output-to-csv)).
+Format as XLSX to facilitate manual investigation in a spreadsheet program (cf. subcommand [`to_xlsx`](https://github.com/labgem/ASMC/wiki/Useful-scripts#format-tsv-output-to-xlsx)).
 
 ### asmc pymol
 Visualize with Pymol a specific target superimposed on its reference structure, by following the steps described [here](https://github.com/labgem/ASMC/wiki/Useful-scripts#visualisation-with-pymol).
