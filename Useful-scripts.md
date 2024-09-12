@@ -119,6 +119,7 @@ Ref - Target
 # Format groups output to XLSX
 
 The subcommand `to_xlsx` transforms a TSV file into a XLSX file. In the new file, each position in the sequence is in its own column. The colors refers to the Weblogo 3 "[Chemistry (AA)](https://weblogo.threeplusone.com/manual.html)" color scheme, resumed hereafter: 
+
 | Chemical properties | 1-letter code aminoacids | Colors |
 |:-:|:-:|:-:|
 | Polar | G,S,T,Y,C | ${\color{green}green}$ |
