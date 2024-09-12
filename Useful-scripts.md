@@ -21,22 +21,22 @@ The identity percentage can be calculated using either target sequences, if the 
 User must provide a set of homologous protein sequences and a [reference sequence file](https://github.com/labgem/ASMC/wiki/File-Format#reference-sequence-file) called by the `--ref-seq` option.
 
 ```
-python ASMC/asmc/compute_perc_id.py -s sequences.fasta --ref-seq ref_seq.txt
+asmc identity -s sequences.fasta --ref-seq ref_seq.txt
 ```
 ## From a set of structure targets
 
 User must provide a set of homologous protein structures and a [reference structure file](https://github.com/labgem/ASMC/wiki/File-Format#reference-structure-file) called by the `--ref-str` option.
 ```
-python ASMC/asmc/compute_perc_id.py -r models.txt --ref-str ref_str.txt
+asmc identity -r models.txt --ref-str ref_str.txt
 ```
 
 
 # Extract amino acid at a queried position
 
-The script `ASMC/asmc/extract_aa.py` extracts the lines of [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) that contain a specific amino acid or residue type at a queried position.
+The subcommand `extract` extracts the lines of [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) that contain a specific amino acid or residue type at a queried position.
 
 ```
-usage: extract_aa.py [-h] -f  -p  -a  [-g]
+usage: asmc extract [-h] -f  -p  -a  [-g]
 
 options:
   -h, --help        show this help message and exit
@@ -48,17 +48,17 @@ options:
 The position numbering corresponds to the position in the active site sequences within [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv); e.g, if the user is looking for a tyrosine (Y) at position 5, the command line is as follows: 
 
 ```
-python ASMC/asmc/extract_aa.py -f groups_x_min_y.tsv -p 5 -a Y
+asmc extract -f groups_x_min_y.tsv -p 5 -a Y
 ```
 Outputs are displayed in the stdout.
 
 
 # Compare active sites from different methods
 
-The script `ASMC/asmc/compare_active_site.py` returns the comparison of active sites present within [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv).
+The subcommand `compare` returns the comparison of active sites present within [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv).
 
 ```
-usage: compare_active_site.py [-h] -f1  -f2  -id
+usage: asmc compare [-h] -f1  -f2  -id
 
 options:
   -h, --help  show this help message and exit
@@ -70,7 +70,7 @@ options:
 User must provide a [TSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) for each clustering method (MSA, structure, pairwise) and the [`identity_targets_refs.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#identity_targets_refstsv) called by the `-id` option.
 
 ```
-python ASMC/asmc/compare_active_site.py -f1 groups_x_min_y.tsv -f2 groups_a_min_b.tsv -id identity_targets_refs.tsv
+asmc compare -f1 groups_x_min_y.tsv -f2 groups_a_min_b.tsv -id identity_targets_refs.tsv
 ```
 
 The output file is named [`active_site_checking.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#active_site_checkingtsv).
@@ -78,19 +78,19 @@ The output file is named [`active_site_checking.tsv`](https://github.com/labgem/
 
 # Retrieve unique active sites and obtain some statistics
 
-The script `ASMC/asmc/stats.py` returns the unique active sites per group and some statistics.
+The subcommand `unique` returns the unique active sites per group and some statistics.
 
 User must provide the file [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv).
 
 ```
-python ASMC/asmc/stats.py groups_x_min_y.tsv
+asmc unique groups_x_min_y.tsv
 ```
 
 The output files are `unique_sequences.tsv` and `groups_stats.tsv`.
 
 # Visualisation with Pymol
 
-The script `ASMC/asmc/zoom_active_site.py` should be used in the Pymol console. It runs some Pymol commands to show the superposed active site residues. To visualise the active sites:
+The subcommand `pymol` returns the path of the script to load into the Pymol console. It runs some Pymol commands to show the superposed active site residues. To visualise the active sites:
 
 - Open Pymol and set a directory containing **all the ASMC outputs** as working directory
 - Use the command `run <path>/ASMC/asmc/zoom_active_site.py` to load the functions
@@ -116,11 +116,21 @@ Ref - Target
 278 GLU - 170 SER
 ```
 
-# Format groups output to CSV
+# Format groups output to XLSX
 
-The script `ASMC/asmc/groups_tsv_to_csv` transforms a TSV file into a CSV file. In the new file, each position in the sequence is in its own column.
+The subcommand `to_xlsx` transforms a TSV file into a XLSX file. In the new file, each position in the sequence is in its own column. The colors refers to the Weblogo 3 "[Chemistry (AA)](https://weblogo.threeplusone.com/manual.html)" color scheme, resumed hereafter: 
+| Chemical properties | 1-letter code aminoacids | Colors |
+|:-:|:-:|:-:|
+| Polar | G,S,T,Y,C | ${\color{green}green}$ |
+| Neutral | Q,N | ${\color{purple}purple}$ |
+| Basic | K,R,H | ${\color{blue}blue}$ |
+| Acidic | D,E | ${\color{red}red}$ |
+| Hydrophobic | A,V,L,I,P,W,F,M | ${\color{black}black}$ |
 
 ```
+usage: run_asmc.py to_xlsx [-h] [-o] -f
+
+Converts a group tsv file to xlsx format
 usage: groups_tsv_to_csv.py [-h] -f  [-n]
 
 options:
