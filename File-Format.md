@@ -9,8 +9,8 @@ For sequence ID in fasta file, you could put any ID but, all `|`, `:` and `.` wi
 ## Reference structure file
 
 **Input of**:
-- `ASMC/run_asmc.py` with the option `-r/--ref`
-- `ASMC/asmc/compute_perc_id.py` with the option `-r/--ref-str`
+- subcommand `run` with the option `-r/--ref`
+- subcommand `identity` with the option `-r/--ref-str`
 
 Mandatory to run ASMC based on structures.
 
@@ -24,10 +24,10 @@ This file contains one reference structure path per line, e.g:
 ## Pocket csv file
 
 **Input of**:
-- `ASMC/run_asmc.py` with the option `-p/--pocket`
+- subcommand `run` with the option `-p/--pocket`
 
 **Output of**:
-- `ASMC/run_asmc.py` if the option `-p/--pocket` isn't provided
+- subcommand `run` if the option `-p/--pocket` isn't provided
 
 File used to indicate the active sites positions. The format is `ID,Chain,pos...`, e.g:
 
@@ -40,15 +40,15 @@ If not provided, this file will be built by ASMC.
 ## Models file
 
 **Input of**:
-- `ASMC/run_asmc.py` with the option `-m/--models`
-- `ASMC/asmc/compute_perc_id.py` with the option `-r/--ref-str`*
+- subcommand `run` with the option `-m/--models`
+- subcommand `identity` with the option `-r/--ref-str`*
 
 *_only the first column is necessary._
 
 **Output of**:
-- `ASMC/run_asmc.py` if the option `-s/--seqs` is provided
+- subcommand `run` if the option `-s/--seqs` is provided
 
-File built by ASMC if the modelling steps is performed. Otherwise, the file should be built by yourself and provided to `ASMC/run_asmc.py`, e.g:
+File built by ASMC if the modelling steps is performed. Otherwise, the file should be built by yourself and provided to the subcommand `run`, e.g:
 
 ```
 /home/User/data/models/target_1.pdb /home/User/data/RefA.pdb
@@ -58,11 +58,11 @@ File built by ASMC if the modelling steps is performed. Otherwise, the file shou
 ## Active sites alignment
 
 **Input of**:
-- `ASMC/run_asmc.py` with the option `-a/--active-sites`
+- subcommand `run` with the option `-a/--active-sites`
 
 **Output of**:
-- `ASMC/run_asmc.py` if the option `-a/--active-sites` isn't provided
-- `ASMC/run_asmc.py` also returns a fasta file for each group which can be used with the option `-a/--active-sites`
+- subcommand `run` if the option `-a/--active-sites` isn't provided
+- subcommand `run` also returns a fasta file for each group which can be used with the option `-a/--active-sites`
 
 This is simply a fasta file containing all active site sequences to be clustered, e.g:
 ```
@@ -77,7 +77,7 @@ MGAPECWEKANLREYKGA
 ## Input for --msa options
 
 **Input of**:
-- `ASMC/run_asmc.py` with the option `-M/--msa`
+- subcommand `run` with the option `-M/--msa`
 
 The file should contain 2 information if only one reference is used:
 - The active site positions in the reference sequence
@@ -100,9 +100,9 @@ RefZ,89,91,93,118,142,143,170,171,172,197,198
 ## Reference sequence file
 
 **Input of**:
-- `ASMC/asmc/compute_perc_id.py` with the option `-R/--ref-seq`
+- subcommand `identity` with the option `-R/--ref-seq`
 
-This file is an input of `ASMC/asmc/compute_perc_id.py` with the option `--ref-seq` and contains one reference ID per line, e.g:
+This file contains one reference ID per line, e.g:
 
 ```
 RefA
@@ -116,11 +116,11 @@ RefZ
 - subcommand `to_xlsx` with the option `-f/--file`
 
 **Output of**:
-- `ASMC/run_asmc.py`
+- subcommand `run`
 
-The `x` corresponds to the `-e/--eps` value of the `ASMC/run_asmc.py`. By default, the value is `auto` so the value is automatically chosen before the clustering, based on the normalised distances distribution.
+The `x` corresponds to the `-e/--eps` value of the subcommand `run`. By default, the value is `auto` so the value is automatically chosen before the clustering, based on the normalised distances distribution.
 
-The `y` corresponds to the `--min-samples` value of the `ASMC/run_asmc.py`. By default, the value is `auto` so the value is `5` if the number of samples ≤ 1500 and `25` for more.
+The `y` corresponds to the `--min-samples` value of the subcommand `run`. By default, the value is `auto` so the value is `5` if the number of samples ≤ 1500 and `25` for more.
 
 The format is `ID  Active_site_sequence  Group_id`, e.g:
 
