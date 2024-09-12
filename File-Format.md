@@ -112,8 +112,8 @@ RefZ
 ## groups_x_min_y.tsv
 
 **Input of**:
-- `ASMC/asmc/compare_active_site.py` with the option `-f1` and `-f2`
-- `ASMC/asmc/groups_tsv_to_csv` with the option `-f/--file`
+- subcommand `compare` with the option `-f1` and `-f2`
+- subcommand `to_xlsx` with the option `-f/--file`
 
 **Output of**:
 - `ASMC/run_asmc.py`
@@ -122,7 +122,7 @@ The `x` corresponds to the `-e/--eps` value of the `ASMC/run_asmc.py`. By defaul
 
 The `y` corresponds to the `--min-samples` value of the `ASMC/run_asmc.py`. By default, the value is `auto` so the value is `5` if the number of samples ≤ 1500 and `25` for more.
 
-The format is `ID Active_site_sequence Group_id`, e.g:
+The format is `ID  Active_site_sequence  Group_id`, e.g:
 
 ```
 ID1	ACQGINFIRVDYEIHIGMGGT	-1
@@ -134,30 +134,17 @@ ID5	SCEGVNFIRVDRLVHVGLIGT	1
 
 Note: The group numbering starts at `0` and `-1` is the ID for the outliers
 
-## groups_x_min_y.csv
-
-**Output of**:
-- `ASMC/asmc/groups_tsv_to_csv`
-
-```
-ID1,A,C,Q,G,I,N,F,I,R,V,D,Y,E,I,H,I,G,M,G,G,T,-1
-ID2,S,A,E,G,I,N,L,M,R,N,S,F,V,Q,H,V,G,H,Q,G,T,0
-ID3,S,A,E,G,I,N,F,V,R,N,S,F,V,Q,H,V,G,H,Q,G,T,0
-ID4,S,C,E,G,V,N,F,V,R,V,D,R,L,V,H,V,G,L,I,G,T,1
-ID5,S,C,E,G,V,N,F,I,R,V,D,R,L,V,H,V,G,L,I,G,T,1
-```
-
 ## identity_targets_refs.tsv
 
 **Input of**:
-- `ASMC/run_asmc.py` as a path in a file to provide to the `-M/--msa`, see above
-- `ASMC/compare_active_site.py` with the option `-id`
+- subcommand `run` as a path in a file to provide to the `-M/--msa`, see above
+- subcommand `compare` with the option `-id`
 
 **Output**:
-- `ASMC/run_asmc.py` if the `-s/--seqs` is provided (homology modelling performed by ASMC with MODELLER)
-- `ASMC/asmc/compute_perc_id.py`
+- subcommand `run` if the `-s/--seqs` is provided (homology modelling performed by ASMC with MODELLER)
+- subcommand `identity`
 
-example for `AMSC/asmc/compute_perc_id.py`:
+Output example for the subcommand `identity`:
 
 ```
 id1	refA	62.50
@@ -167,12 +154,12 @@ id4	refZ	50.00
 id5	refZ	62.50
 ```
 
-Note: the identity_targets_refs.tsv returned by `ASMC/run_asmc.py` have 4 columns, the last column contains the value of `--id` option
+Note: the identity_targets_refs.tsv returned by the subcommand `run` have 4 columns, the last column contains the value of `--id` option.
 
 ## active_site_checking.tsv
 
 **Output of**:
-- `ASMC/asmc/compare_active_site.py`
+- subcommand `compare`
 
 The format of this file is: `ID	G1	SEQ1	G2	SEQ2	DIFF	REF_ID	PERC_ID	REF_SEQ`, e.g:
 
