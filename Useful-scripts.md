@@ -116,9 +116,11 @@ Ref - Target
 278 GLU - 170 SER
 ```
 
-# Format groups output to XLSX
+# Format TSV output to XLSX
 
 The subcommand `to_xlsx` transforms a TSV file into a XLSX file. In the new file, each position in the sequence is in its own column. The colors refers to the Weblogo 3 "[Chemistry (AA)](https://weblogo.threeplusone.com/manual.html)" color scheme, resumed hereafter: 
+
+<div align="center">
 
 | Chemical properties | 1-letter code aminoacids | Colors |
 |:-:|:-:|:-:|
@@ -128,20 +130,20 @@ The subcommand `to_xlsx` transforms a TSV file into a XLSX file. In the new file
 | Acidic | D,E | ${\color{red}red}$ |
 | Hydrophobic | A,V,L,I,P,W,F,M | ${\color{black}black}$ |
 
-```
-usage: run_asmc.py to_xlsx [-h] [-o] -f
+</div>
 
-Converts a group tsv file to xlsx format
-usage: groups_tsv_to_csv.py [-h] -f  [-n]
+```
+usage: asmc to_xlsx [-h] [-o] -f
 
 options:
-  -h, --help    show this help message and exit
-  -f , --file   Group tsv file returned by run_asmc.py
-  -n , --name   output name without extension
+  -h, --help     show this help message and exit
+  -f, --file     Group tsv file
+  -o, --outdir   output name (default: <input_name>.xlsx)
 ```
-User must provide a [TSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv).
+User must provide a [TSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) and run the following command:
 
 ```
-python /home/tbailly/aladin/ASMC/asmc/groups_tsv_to_csv.py -f groups_x_min_y.tsv 
+asmc to_xlsx -f groups_x_min_y.tsv 
 ```
-The output file is a [CSV file](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ycsv).
+
+The output file is now an XLSX file, which can be opened with a spreadsheet program.
