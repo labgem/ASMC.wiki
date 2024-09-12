@@ -80,10 +80,20 @@ The output file is named [`active_site_checking.tsv`](https://github.com/labgem/
 
 The subcommand `unique` returns the unique active sites per group and some statistics.
 
-User must provide the file [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv).
+```
+usage: asmc unique [-h] -f
+
+Returns the unique active sites per group and some statistics
+
+options:
+  -h, --help    show this help message and exit
+  -f , --file   tsv group file with all active sites from asmc run
+```
+
+User must provide the file [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) to the following subcommand:
 
 ```
-asmc unique groups_x_min_y.tsv
+asmc unique -f groups_x_min_y.tsv
 ```
 
 The output files are `unique_sequences.tsv` and `groups_stats.tsv`.
