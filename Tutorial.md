@@ -52,7 +52,7 @@ Several python scripts were designed to further analyze ASMC clusters, more deta
 <!-- center and resize the image with html syntax -->
 <p align="center">
   <img src="https://github.com/labgem/ASMC/blob/main/docs/groups_logo.png" alt="Tutorial output"
-       width="367"
-       height="639"
+       width="550"
+       height="958"
   />
 </p>
