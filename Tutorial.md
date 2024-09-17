@@ -37,7 +37,7 @@ Once completed, the following output files are available:
 - [`active_site_alignment.fasta`](https://github.com/labgem/ASMC/wiki/File-Format#active-sites-alignment) : active site sequences for each protein, in FASTA format.
 - [`groups_0.12_min_5.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) : clustering computed by DBSCAN, here with `eps=0.12` and `min_samples=5` - automatically computed by DBSCAN if not provided by users.
 - `GX.fasta` : FASTA file for each DBSCAN group, here with `X = [-1:3]`.
-- `groups_logo.png` : sequence logos for all DBSCAN groups (Figure 1), with the number of sequences per group indicated in the bottom right-hand corner.
+- `groups_logo.png` : sequence logos for all DBSCAN groups, with the number of sequences per group indicated in the bottom right-hand corner.
 - `models/` : directory including all the 3D models listed in `models.txt`.
 - `pairwise/` : directory including all the structural pairwise alignments, computed by US-align, in FASTA format. 
 - `superposition/` : directory including all the PDB models with 3D coordinates aligned on its reference.
@@ -48,4 +48,11 @@ If a group is wide enough, users can try to generate sub-clusters using the [Re-
 
 Several python scripts were designed to further analyze ASMC clusters, more details in the section [How to deal with ASMC outputs](https://github.com/labgem/ASMC/wiki/Options-and-Usages#how-to-deal-with-asmc-outputs).
 
-**FIGURE 1 TO ADD (groups_logo.png)**
+<!-- ![Tutorial output](docs/groups_logo.png) -->
+<!-- center and resize the image with html syntax -->
+<p align="center">
+  <img src="https://github.com/labgem/ASMC/blob/main/docs/groups_logo.png" alt="Tutorial output"
+       width="367"
+       height="639"
+  />
+</p>
