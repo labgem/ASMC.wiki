@@ -104,7 +104,7 @@ asmc run --log run_asmc.log --threads 6 --msa msa.txt
 
 ### *Re-Clustering*
 
-Warning: user must provide a directory name with the `-o` option when using these command lines in order to avoid erasing the previous files. If the directory doesn't exist, `run_asmc.py` will create it on the fly. 
+Warning: user must provide a directory name with the `-o` option when using these command lines in order to avoid erasing the previous files. If the directory doesn't exist, the `run` option will create it on the fly. 
 
 *- with different DBSCAN parameters*
 
