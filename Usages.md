@@ -79,7 +79,7 @@ Stop ASMC after the **Structural Alignment** - option `--end alignment`.
 User must provide a [reference file](https://github.com/labgem/ASMC/wiki/File-Format#reference-structure-file) relating to protein reference(s), a [pocket csv file](https://github.com/labgem/ASMC/wiki/File-Format#pocket-csv-file) and a [model file](https://github.com/labgem/ASMC/wiki/File-Format#models-file) relating to 3D models obtained with MODELLER, AlphaFold or other method (PDB format).
 
 ```
-asmc run python ASMC/run_asmc.py --log run_asmc.log --threads 6 -r reference_file -p pocket.csv -m models.txt --end alignment
+asmc run --log run_asmc.log --threads 6 -r reference_file -p pocket.csv -m models.txt --end alignment
 ```
 
 ## Clustering
