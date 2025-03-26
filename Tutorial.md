@@ -20,7 +20,7 @@ The last file required is `reference_file` which must be written as follows, rep
 <path_to_ASMC>/ASMC/docs/tutorial/MATA.pdb
 ```
 
-NB: if the active site is unknown, please consider this [section](https://github.com/labgem/ASMC/wiki/Options-and-Usages#asmc-default).
+NB: if the active site is unknown, please consider this [section](https://github.com/labgem/ASMC/wiki/Usages#asmc-default).
 
 # Usage
 Change the working directory for `<path_to_ASMC>/ASMC/docs/tutorial/` and run ASMC with `reference_file`, `pocket.csv` and `sequences.fasta` called with the `-r`, `-p` and `-s` options, respectively.
