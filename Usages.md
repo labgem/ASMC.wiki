@@ -80,7 +80,7 @@ asmc run --log run_asmc.log --threads 6 -r reference_file -p pocket.csv -m model
 ```
 
 ### *MSA Clustering*
-First, user must [calculate the identity percentage](https://github.com/labgem/ASMC/wiki/Useful-scripts#get-identity-percentage-between-targets-and-references) between targets and reference(s). This step is optional if there is only one reference and mandatory if there are several.
+First, user must [calculate the identity percentage](https://github.com/labgem/ASMC/wiki/Preparation-and-Analysis#get-identity-percentage-between-targets-and-references) between targets and reference(s). This step is optional if there is only one reference and mandatory if there are several.
 
 User must provide a MSA in fasta format (not performed by ASMC) and a [specific file](https://github.com/labgem/ASMC/wiki/File-Format#input-for---msa-options) called using the `--msa` option.
 
@@ -111,19 +111,19 @@ asmc run -o group_split --log run_asmc.log --threads 6 -a G2.fasta
 # How to deal with ASMC outputs
 When the ASMC process is complete, you should get two important output files: `groups_logo.png`, displaying the sequence logos for each ASMC group in a column, and [`groups_x_min_y.tsv`](https://github.com/labgem/ASMC/wiki/File-Format#groups_x_min_ytsv) from which you can obtain some interesting information with the following subcommands.
 ## subcommand extract 
-Extracts lines (i.e. active site sequences) that contain a specific amino acid or residue type at a queried position (cf. subcommand [`extract`](https://github.com/labgem/ASMC/wiki/Useful-scripts#extract-amino-acid-at-a-queried-position)).
+Extracts lines (i.e. active site sequences) that contain a specific amino acid or residue type at a queried position (cf. subcommand [`extract`](https://github.com/labgem/ASMC/wiki/Preparation-and-Analysis#extract-amino-acid-at-a-queried-position)).
 
 ## subcommand unique
-Remove duplicated active site sequences (cf. subcommand [`unique`](https://github.com/labgem/ASMC/wiki/Useful-scripts#retrieve-unique-active-sites-and-obtain-some-statistics)).
+Remove duplicated active site sequences (cf. subcommand [`unique`](https://github.com/labgem/ASMC/wiki/Preparation-and-Analysis#retrieve-unique-active-sites-and-obtain-some-statistics)).
 
 ## subcommand compare
-Compare with another file `groups_x_min_y.tsv`, e.g, between structure- and MSA-based clustering (cf. subcommand [`compare`](https://github.com/labgem/ASMC/wiki/Useful-scripts#compare-active-sites-from-different-methods)).
+Compare with another file `groups_x_min_y.tsv`, e.g, between structure- and MSA-based clustering (cf. subcommand [`compare`](https://github.com/labgem/ASMC/wiki/Preparation-and-Analysis#compare-active-sites-from-different-methods)).
 
 ## subcommand to_xlsx
-Format as XLSX to facilitate manual investigation in a spreadsheet program (cf. subcommand [`to_xlsx`](https://github.com/labgem/ASMC/wiki/Useful-scripts#format-tsv-output-to-xlsx)).
+Format as XLSX to facilitate manual investigation in a spreadsheet program (cf. subcommand [`to_xlsx`](https://github.com/labgem/ASMC/wiki/Preparation-and-Analysis#convert-tsv-to-xlsx)).
 
 ## subcommand pymol
-Visualize with Pymol a specific target superimposed on its reference structure, by following the steps described [here](https://github.com/labgem/ASMC/wiki/Useful-scripts#visualisation-with-pymol).
+Visualize with Pymol a specific target superimposed on its reference structure, by following the steps described [here](https://github.com/labgem/ASMC/wiki/Preparation-and-Analysis#visualisation-with-pymol).
 
 # Output Summary
 
