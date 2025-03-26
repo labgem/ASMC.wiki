@@ -1,5 +1,5 @@
 # Requirement
-[Installation](https://github.com/labgem/ASMC?tab=readme-ov-file#installation) and [Configuration](https://github.com/labgem/ASMC?tab=readme-ov-file#configuration) steps must be completed before this part.
+The [Installation](https://github.com/labgem/ASMC?tab=readme-ov-file#installation) step must be completed before this part.
 
 # Preface
 This tutorial describes how to run ASMC on a family of homologous proteins, named Amine Dehydrogenases (AmDHs), when the active site residues are known (cf. [ASMC with user-refined pocket](https://github.com/labgem/ASMC/wiki/Options-and-Usages#asmc-with-user-refined-pockets---recommended)).
