@@ -36,7 +36,7 @@ asmc run --log run_asmc.log --threads 6 -r reference_file -s sequences.fasta
 ```
 The algorithm will set the best-ranked P2RANK pocket as the pocket reference to be used for both the structural alignment and clustering steps.
 
-However, we recommend users to carefully define their active site by following the [Pocket Search](https://github.com/labgem/ASMC/wiki/Options-and-Usages#pocket-search) step before running ASMC with the protocole presented hereafter.
+However, we recommend users to carefully define their active site by following the [Pocket Search](https://github.com/labgem/ASMC/wiki/Usages#pocket-search) step before running ASMC with the protocole presented hereafter.
 
 # ASMC with user-refined pocket(s) - RECOMMENDED
 Skip **Pocket Search** and run **Homology Modeling**, **Structural Alignment** and **Clustering**.
