@@ -46,7 +46,7 @@ Proteins belonging to group -1 (`G-1.fasta`) must be considered as "outliers" si
 
 If a group is wide enough, users can try to generate sub-clusters using the [Re-Clustering](https://github.com/labgem/ASMC/wiki/Usages#re-clustering) procedure, by playing with the `--eps` parameter. 
 
-Several python scripts were designed to further analyze ASMC clusters, more details in the section [How to deal with ASMC outputs](https://github.com/labgem/ASMC/wiki/Options-and-Usages#how-to-deal-with-asmc-outputs).
+Several python scripts were designed to further analyze ASMC clusters, more details in the section [How to deal with ASMC outputs](https://github.com/labgem/ASMC/wiki/Usages#how-to-deal-with-asmc-outputs).
 
 <!-- ![Tutorial output](docs/groups_logo.png) -->
 <!-- center and resize the image with html syntax -->
