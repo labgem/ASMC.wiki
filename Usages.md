@@ -1,14 +1,17 @@
 ASMC aims at highlighting the amino acid diversity that composes the active site of a given homologous protein family. To achieve this, ASMC requires at least one reference protein structure – as we shall see later, more relevant groups are obtained by increasing the number of reference protein structures. Reference structures should be carefully selected under the biological context (open/close state, monomer, ligands, enzymatic results...) and priority should be given to high-resolution holo structures, namely protein-ligand complexes, since active sites are often better characterized.
 
 The ASMC pipeline is designed as a user-friendly automated framework to achieve the modeling and clustering of homologous protein active sites. Otherwise, ASMC can be executed in several ways, depending on the user’s objective:
-- ASMC default
-- ASMC with user-refined pocket(s) - RECOMMENDED
-- Pocket Search
-- Homology Modeling
-- Structural Alignment
-- Clustering
-  - MSA Clustering
-  - Re-Clustering
+- ASMC default - [link](https://github.com/labgem/ASMC/wiki/Usages#asmc-default)
+- ASMC with user-refined pocket(s) - RECOMMENDED - [link](https://github.com/labgem/ASMC/wiki/Usages#asmc-with-user-refined-pockets---recommended)
+- Pocket Search - [link](https://github.com/labgem/ASMC/wiki/Usages#pocket-search)
+- Homology Modeling - [link](https://github.com/labgem/ASMC/wiki/Usages#homology-modeling)
+- Structural Alignment - [link](https://github.com/labgem/ASMC/wiki/Usages#structural-alignment)
+- Clustering - [link](https://github.com/labgem/ASMC/wiki/Usages#clustering)
+  - List of models - [link](https://github.com/labgem/ASMC/wiki/Usages#list-of-models)
+  - MSA Clustering - [link](https://github.com/labgem/ASMC/wiki/Usages#msa-clustering)
+  - Re-Clustering - [link](https://github.com/labgem/ASMC/wiki/Usages#re-clustering)
+
+Some useful commands are available to further format ASMC outputs, see [How to deal with ASMC outputs](https://github.com/labgem/ASMC/wiki/Usages#how-to-deal-with-asmc-outputs)
 
 # Output Summary
 |  | ASMC default | ASMC with user-refined pocket(s) | Pocket Search | Homology Modeling | Structural Alignment | MSA Clustering | Re-Clustering |
