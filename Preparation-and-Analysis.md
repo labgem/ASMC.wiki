@@ -126,7 +126,7 @@ Ref - Target
 278 GLU - 170 SER
 ```
 
-# Format TSV output to XLSX
+# Convert TSV to XLSX
 
 The subcommand `to_xlsx` transforms a TSV file into a XLSX file. In the new file, each position in the sequence is in its own column. The colors refers to the Weblogo 3 "[Chemistry (AA)](https://weblogo.threeplusone.com/manual.html)" color scheme, resumed hereafter: 
 
