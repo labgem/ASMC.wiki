@@ -1,34 +1,17 @@
 ASMC aims at highlighting the amino acid diversity that composes the active site of a given homologous protein family. To achieve this, ASMC requires at least one reference protein structure – as we shall see later, more relevant groups are obtained by increasing the number of reference protein structures. Reference structures should be carefully selected under the biological context (open/close state, monomer, ligands, enzymatic results...) and priority should be given to high-resolution holo structures, namely protein-ligand complexes, since active sites are often better characterized.
 
 The ASMC pipeline is designed as a user-friendly automated framework to achieve the modeling and clustering of homologous protein active sites. Otherwise, ASMC can be executed in several ways, depending on the user’s objective:
-- ASMC default - [link](https://github.com/labgem/ASMC/wiki/Usages#asmc-default)
-- ASMC with user-refined pocket(s) - RECOMMENDED - [link](https://github.com/labgem/ASMC/wiki/Usages#asmc-with-user-refined-pockets---recommended)
-- Pocket Search - [link](https://github.com/labgem/ASMC/wiki/Usages#pocket-search)
-- Homology Modeling - [link](https://github.com/labgem/ASMC/wiki/Usages#homology-modeling)
-- Structural Alignment - [link](https://github.com/labgem/ASMC/wiki/Usages#structural-alignment)
-- Clustering - [link](https://github.com/labgem/ASMC/wiki/Usages#clustering)
-  - List of models - [link](https://github.com/labgem/ASMC/wiki/Usages#list-of-models)
-  - MSA Clustering - [link](https://github.com/labgem/ASMC/wiki/Usages#msa-clustering)
-  - Re-Clustering - [link](https://github.com/labgem/ASMC/wiki/Usages#re-clustering)
+- [ASMC default](https://github.com/labgem/ASMC/wiki/Usages#asmc-default)
+- [ASMC with user-refined pocket(s) - RECOMMENDED](https://github.com/labgem/ASMC/wiki/Usages#asmc-with-user-refined-pockets---recommended)
+- [Pocket Search](https://github.com/labgem/ASMC/wiki/Usages#pocket-search)
+- [Homology Modeling](https://github.com/labgem/ASMC/wiki/Usages#homology-modeling)
+- [Structural Alignment](https://github.com/labgem/ASMC/wiki/Usages#structural-alignment)
+- [Clustering](https://github.com/labgem/ASMC/wiki/Usages#clustering)
+  - [List of models](https://github.com/labgem/ASMC/wiki/Usages#list-of-models)
+  - [MSA Clustering](https://github.com/labgem/ASMC/wiki/Usages#msa-clustering)
+  - [Re-Clustering](https://github.com/labgem/ASMC/wiki/Usages#re-clustering)
 
 Some useful commands are available to further format ASMC outputs, see [How to deal with ASMC outputs](https://github.com/labgem/ASMC/wiki/Usages#how-to-deal-with-asmc-outputs)
-
-# Output Summary
-|  | ASMC default | ASMC with user-refined pocket(s) | Pocket Search | Homology Modeling | Structural Alignment | MSA Clustering | Re-Clustering |
-|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| pocket.csv | :white_check_mark: |  | :white_check_mark: | **\*** | **\*** |  |  |
-| prank_outputs | :white_check_mark: |  | :white_check_mark: | **\*** | **\*** |  |  |
-| models/ | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | **\*** |  |  |
-| models.txt | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | **\*** |  |  |
-| identity_targets_ref.tsv | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | **\*** |  |  |
-| pairwise/ | :white_check_mark: | :white_check_mark: |  |  | :white_check_mark: |  |  |
-| superposition/ | :white_check_mark: | :white_check_mark: |  |  | :white_check_mark: |  |  |
-| active_site_alignment.fasta | :white_check_mark: | :white_check_mark: |  |  | :white_check_mark: |  |  |
-| groups_x_min_y.tsv | :white_check_mark: | :white_check_mark: |  |  |  | :white_check_mark: | :white_check_mark: |
-| groups_logo.png | :white_check_mark: | :white_check_mark: |  |  |  | :white_check_mark: | :white_check_mark: |
-| fasta file for each group | :white_check_mark: | :white_check_mark: |  |  |  | :white_check_mark: | :white_check_mark: |
-
-(*): this output will be created depending on whether the user provides specific inputs. See sections below for more details.
 
 # ASMC default
 Run ASMC in a blind way (unknown active site) including **Pocket Search**, **Homology Modeling**, **Structural Alignment** and **Clustering**.
@@ -141,3 +124,23 @@ Format as XLSX to facilitate manual investigation in a spreadsheet program (cf. 
 
 ## subcommand pymol
 Visualize with Pymol a specific target superimposed on its reference structure, by following the steps described [here](https://github.com/labgem/ASMC/wiki/Useful-scripts#visualisation-with-pymol).
+
+# Output Summary
+
+The following table indicates which outputs user will get depending on its ASMC use:
+
+|  | ASMC default | ASMC with user-refined pocket(s) | Pocket Search | Homology Modeling | Structural Alignment | MSA Clustering | Re-Clustering |
+|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| pocket.csv | :white_check_mark: |  | :white_check_mark: | **\*** | **\*** |  |  |
+| prank_outputs | :white_check_mark: |  | :white_check_mark: | **\*** | **\*** |  |  |
+| models/ | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | **\*** |  |  |
+| models.txt | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | **\*** |  |  |
+| identity_targets_ref.tsv | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | **\*** |  |  |
+| pairwise/ | :white_check_mark: | :white_check_mark: |  |  | :white_check_mark: |  |  |
+| superposition/ | :white_check_mark: | :white_check_mark: |  |  | :white_check_mark: |  |  |
+| active_site_alignment.fasta | :white_check_mark: | :white_check_mark: |  |  | :white_check_mark: |  |  |
+| groups_x_min_y.tsv | :white_check_mark: | :white_check_mark: |  |  |  | :white_check_mark: | :white_check_mark: |
+| groups_logo.png | :white_check_mark: | :white_check_mark: |  |  |  | :white_check_mark: | :white_check_mark: |
+| fasta file for each group | :white_check_mark: | :white_check_mark: |  |  |  | :white_check_mark: | :white_check_mark: |
+
+(*): this output will be created depending on whether the user provides specific inputs. See sections above for more details.
