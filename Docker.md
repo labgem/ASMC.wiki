@@ -1,0 +1,1 @@
+Instructions for using ASMC in a docker container will soon be available
