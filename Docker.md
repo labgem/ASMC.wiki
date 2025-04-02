@@ -1,4 +1,4 @@
-The asmc image is used to create a container with ASMC and all its dependencies installed inside an Ubuntu environment.
+The asmc image is used to create a container including ASMC and all its dependencies, directly installed inside an Ubuntu environment.
 
 # Get the image
 
@@ -6,7 +6,7 @@ The asmc image is used to create a container with ASMC and all its dependencies 
 docker pull labgem/asmc
 ```
 
-# Create, start and go into the container shell's
+# Create, start and go into the container shell
 
 ```
 docker create -u ubuntu --name asmc asmc
@@ -20,25 +20,25 @@ or in a single command:
 docker run -it -u ubuntu --name asmc asmc
 ```
 
-If you forget the `-u ubuntu` option, you will need to use the following command to change users inside the container: `su ubuntu`.
+If you forget the `-u ubuntu` option, use the following command from the container to change the user: `su ubuntu`.
 
 # Usages
 
-ASMC is then used as in any Linux environment, see this page: [Usages](https://github.com/labgem/ASMC/wiki/Usages). To exit the container uses `exit` or CTRL+D
+ASMC is then used as in any Linux environment, see this page: [Usages](https://github.com/labgem/ASMC/wiki/Usages). To exit the container, use `exit` or CTRL+D.
 
 # Import and export data
 
-The `docker cp` command copies files between the container and a local system. This command is to be executed in a shell outside the container while the container is running. Either files or directories can be copied.
+The command `docker cp` copies files between the container and a local system. This command must be executed in a shell outside the container and while the container is running. Either files or directories can be copied.
 
-For more detailed data management, please refer to [https://docs.docker.com/engine/storage/volumes](https://docs.docker.com/engine/storage/volumes)
+For more details about data management, please refer to [https://docs.docker.com/engine/storage/volumes](https://docs.docker.com/engine/storage/volumes).
 
-## Local system to container
+## From local system to container
 
 ```
 docker cp <path_to_data> asmc:/home/ubuntu/
 ```
 
-## Container to local system
+## From container to local system
 
 ```
 docker cp asmc:/home/ubuntu/<path_to_data> <local_path>
